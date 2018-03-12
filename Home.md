@@ -12,7 +12,7 @@ Edécio Fernando Iepsen
 
 **MOTIVAÇÃO/JUSTIFICATIVA**
 
-Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões. Isto guiará os convidados de tais eventos a escolherem os presentes corretamente e sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SQL, HTML, CSS, Javascript), bem como de bibliotecas e de *frameworks* (CodeIgniter, jQuery). Além disso, padrões como MVC e *Web Design* Responsivo serão observados. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
+Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, aniversários, casamentos, formaturas, amigos secretos, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente e sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SQL, HTML, CSS, Javascript), bem como de bibliotecas e de *frameworks* (CodeIgniter, jQuery). Além disso, padrões como MVC e *Web Design* Responsivo serão observados. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
 
 **OBJETIVO GERAL**
 
@@ -25,7 +25,7 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [ ] Estruturar proposta de projeto (Proposta);
 - [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
 - [ ] Realizar revisão teórica para possibilitar o desenvolvimento do trabalho (Revisão Teórica);
-- [ ] Estruturar banco de dados de acordo com as necessidades do sistema (Banco);
+- [ ] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
 - [ ] Criar e desenvolver as models para possibilitar cadastro, atualização e exclusão de dados do banco (Models);
 - [ ] Criar e desenvolver as views de conteúdos secundários das páginas (Views Secundárias);
 - [ ] Criar e desenvolver as views de conteúdos principais das páginas (Views Principais);
@@ -33,19 +33,19 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [ ] Criar e desenvolver artigo detalhando o trabalho em TCC II (Artigo);
 - [ ] Criar a rotina básica de login (Login);
 - [ ] Implantar as restrições de acesso para usuários (Restrições);
-- [ ] Possibilitar a geração de gráficos e de relatórios de usuários (Gráficos e Relatórios);
-- [ ] Revisar toda a implantação do projeto e realizar correções finais em front-end e em back-end (Revisão).
+- [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
+- [ ] Revisar o artigo e toda a implantação do projeto, realizando correções finais em front-end e em back-end (Revisão).
 
 **CRONOGRAMA**
 
-O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos específicos acima descritos (todas as datas estão no ano de 2018):
+O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos específicos acima descritos (todas as datas estão no ano de 2018 e são baseadas nas datas de bancas e de entregas previamente estabelecidas):
 
 | Etapa                 | Até 30/03 | Até 11/05 | Até 24/06 | TCC II |
 | --------------------- | --------- | --------- | --------- | ------ |
 | Proposta              | X         |           |           |        |
 | Relatório             |           | X         | X         |        |
 | Revisão Teórica       |           | X         | X         |        |
-| Banco                 |           | X         |           |        |
+| Banco de Dados        |           | X         |           |        |
 | Models                |           |           | X         |        |
 | Views Secundárias     |           |           | X         |        |
 | Views Principais      |           |           | X         |        |
@@ -58,7 +58,7 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 
 **REQUISITOS FUNCIONAIS**
 
-Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema, incluindo o cadastro, a atualização e a exclusão dos dados do banco, bem como a geração de relatórios.
+Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 
 - [ ] Cadastrar usuários
 - [ ] Cadastrar endereços
@@ -84,11 +84,21 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema, inclu
 - [ ] Organizar itens de lista por nome
 - [ ] Organizar itens de lista por prioridade (ranking)
 - [ ] Organizar itens de lista por data de inserção
+- [ ] Visualizar perfil de usuário
 - [ ] Vincular usuários (amizade)
+- [ ] Desvincular usuários (desfazer amizade)
+- [ ] Bloquear amigos
 - [ ] Convidar amigos para evento
-- [ ] Determinar comparecimento a evento
+- [ ] Marcar comparecimento a evento
 - [ ] Marcar item de lista como comprado
-- [ ] Gerar gráficos e relatórios
+- [ ] Sortear amigo secreto
+- [ ] Gerar gráficos e/ou relatórios de usuários por idade
+- [ ] Gerar gráficos e/ou relatórios de usuários por sexo
+- [ ] Gerar gráficos e/ou relatórios de usuários por localidade (cidade e UF)
+- [ ] Gerar gráficos e/ou relatórios de eventos por tipo
+- [ ] Gerar gráficos e/ou relatórios de eventos por época do ano
+- [ ] Gerar gráficos e/ou relatórios de listas por tipos de itens
+- [ ] Gerar gráficos e/ou relatórios de itens comprados por lista
 
 **REQUISITOS NÃO FUNCIONAIS**
 
@@ -100,10 +110,12 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Somente convidados tem acesso ao evento e à lista de presentes do evento;
 * Somente usuário criador de determinada lista de presentes pode alterá-la, bem como seu evento e os seus convidados;
 * Somente usuário criador de determinada lista de presentes não poderá visualizar os itens comprados;
+* Convidados não poderão marcar comparecimento a evento após a data limite estabelecida pelo criador da lista;
 * Convidados não poderão visualizar quem comprou os itens da lista (exceto os que comprou);
 * Convidados não poderão marcar como comprados mais do que o número de itens máximo por usuário determinado pelo criador da lista;
 * Endereços somente podem ser cadastrados via API de endereços;
 * Produtos somente podem ser cadastrados via API de produtos;
 * Usuários podem ter no máximo dez listas ativas;
-* O sistema executará somente em navegadores *web*;
-* A área interna só será acessível após o *login* de um usuário previamente cadastrado.
+* A área interna só será acessível após o *login* de um usuário previamente cadastrado;
+* Usuários ficam impossibilitados de logar no sistema por 24 horas após cinco falhas em tentativas consecutivas de login;
+* O sistema executará somente em navegadores *web*.
