@@ -16,7 +16,7 @@ Trata-se de um sistema que permitirá que usuários criem e administrem listas d
 
 **OBJETIVO GERAL**
 
-Desenvolver um *software* que abarque o controle de listas de presentes de ocasiões e suas particularidades.
+Desenvolver um *software* que abarque o controle de particularidades de listas de presentes de ocasiões de variados tipos, bem como um relatório e um artigo que detalhem este desenvolvimento.
 
 **OBJETIVOS ESPECÍFICOS**
 
