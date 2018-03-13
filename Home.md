@@ -12,7 +12,7 @@ Edécio Fernando Iepsen
 
 **MOTIVAÇÃO/JUSTIFICATIVA**
 
-Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, aniversários, casamentos, formaturas, amigos secretos, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente e sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SQL, HTML, CSS, Javascript), bem como de bibliotecas e de *frameworks* (CodeIgniter, jQuery). Além disso, padrões como MVC e *Web Design* Responsivo serão observados. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
+Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, aniversários, casamentos, formaturas, amigos secretos, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente e sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SQL, HTML, CSS, Javascript), bem como de bibliotecas e de *frameworks* (CodeIgniter, jQuery) e APIs (Buscapé e Facebook). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir um aplicativo Android, comunicando-se com o banco de dados via *webservice* (JSON). Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
 
 **OBJETIVO GERAL**
 
@@ -34,6 +34,7 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [ ] Criar a rotina básica de login (Login);
 - [ ] Implantar as restrições de acesso para usuários (Restrições);
 - [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
+- [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
 - [ ] Revisar o artigo e toda a implantação do projeto, realizando correções finais em front-end e em back-end (Revisão).
 
 **CRONOGRAMA**
@@ -54,6 +55,7 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Login                 |           |           |           | X      |
 | Restrições            |           |           |           | X      |
 | Gráficos e Relatórios |           |           |           | X      |
+| Aplicativo Móvel      |           |           |           | X      |
 | Revisão               |           |           |           | X      |
 
 **REQUISITOS FUNCIONAIS**
