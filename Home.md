@@ -82,6 +82,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Excluir itens de listas
 - [ ] Excluir listas
 - [ ] Organizar itens de lista por nome
+- [ ] Organizar itens de lista por categoria
+- [ ] Organizar itens de lista por preço
 - [ ] Organizar itens de lista por prioridade (ranking)
 - [ ] Organizar itens de lista por data de inserção
 - [ ] Visualizar perfil de usuário
