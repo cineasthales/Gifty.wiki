@@ -12,7 +12,7 @@ Edécio Fernando Iepsen
 
 **MOTIVAÇÃO/JUSTIFICATIVA**
 
-Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, aniversários, casamentos, formaturas, amigos secretos, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente e sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SQL, HTML, CSS, Javascript), bem como de bibliotecas e de *frameworks* (CodeIgniter, jQuery) e APIs (Buscapé e Facebook). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir um aplicativo Android, comunicando-se com o banco de dados via *webservice* (JSON). Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
+Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, aniversários, casamentos, formaturas, amigos secretos, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente e sem risco de repetição, mas sem descartar a surpresa do que efetivamente será dado. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SQL, HTML, CSS, Javascript), bem como de bibliotecas e de *frameworks* (CodeIgniter, jQuery) e APIs (Correios, Buscapé e Facebook). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir um aplicativo Android, comunicando-se com o banco de dados via *webservice* (JSON). Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
 
 **OBJETIVO GERAL**
 
@@ -83,12 +83,19 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Excluir tipos de eventos
 - [ ] Excluir itens de listas
 - [ ] Excluir listas
+- [ ] Organizar amigos por nome
+- [ ] Organizar amigos por data de início da amizade
+- [ ] Organizar eventos por data e hora do evento
+- [ ] Organizar eventos por nome de local
+- [ ] Organizar eventos por título
+- [ ] Organizar eventos por tipo de evento
+- [ ] Organizar eventos por data limite de confirmação
+- [ ] Organizar eventos por data de criação do evento
 - [ ] Organizar itens de lista por nome
 - [ ] Organizar itens de lista por categoria
 - [ ] Organizar itens de lista por preço
 - [ ] Organizar itens de lista por prioridade (ranking)
 - [ ] Organizar itens de lista por data de inserção
-- [ ] Visualizar perfil de usuário
 - [ ] Vincular usuários (amizade)
 - [ ] Desvincular usuários (desfazer amizade)
 - [ ] Bloquear amigos
@@ -96,6 +103,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Marcar comparecimento a evento
 - [ ] Marcar item de lista como comprado
 - [ ] Sortear amigo secreto
+- [ ] Determinar nível de visão da lista (todos os amigos ou apenas convidados)
+- [ ] Mostrar recomendações de presentes baseados em listas anteriores e interesses do usuário
 - [ ] Gerar gráficos e/ou relatórios de usuários por idade
 - [ ] Gerar gráficos e/ou relatórios de usuários por sexo
 - [ ] Gerar gráficos e/ou relatórios de usuários por localidade (cidade e UF)
@@ -112,8 +121,9 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de eventos;
 * Somente usuários amigos podem ser convidados para eventos;
 * Somente convidados tem acesso ao evento e à lista de presentes do evento;
-* Somente usuário criador de determinada lista de presentes pode alterá-la, bem como seu evento e os seus convidados;
-* Somente usuário criador de determinada lista de presentes não poderá visualizar os itens comprados;
+* Somente usuário criador de determinado evento pode alterá-lo, bem como determinar os convidados;
+* Somente usuário dono de determinada lista pode alterar os presentes vinculados a esta;
+* Somente usuário dono de determinada lista de presentes não poderá visualizar os itens comprados;
 * Convidados não poderão marcar comparecimento a evento após a data limite estabelecida pelo criador da lista;
 * Convidados não poderão visualizar quem comprou os itens da lista (exceto os que comprou);
 * Convidados não poderão marcar como comprados mais do que o número de itens máximo por usuário determinado pelo criador da lista;
@@ -121,5 +131,5 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Produtos somente podem ser cadastrados via API de produtos;
 * Usuários podem ter no máximo dez listas ativas;
 * A área interna só será acessível após o *login* de um usuário previamente cadastrado;
-* Usuários ficam impossibilitados de logar no sistema por 24 horas após cinco falhas em tentativas consecutivas de login;
-* O sistema executará somente em navegadores *web*.
+* Usuários só poderão ter acesso liberado após cinco tentativas falhas de login com alteração de senha;
+* O sistema executará somente em navegadores *web* e sistemas operacionais Android.
