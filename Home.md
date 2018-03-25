@@ -137,3 +137,4 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 **DIAGRAMA ENTIDADE-RELACIONAMENTO**
 
 O diagrama entidade-relacionamento projeta o banco de dados de acordo com as necessidades do sistema. Estão previstas tabelas para usuários, endereços, telefones, eventos, tipos de eventos e itens de listas. Além disso, os relacionamentos M:N geram as tabelas amizades, convidados e listas.
+![diagrama](https://www.dropbox.com/s/k96wvchmcpapf73/modelagem.png?dl=0)
