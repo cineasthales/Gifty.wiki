@@ -119,6 +119,7 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 
 * Somente Administrador de Sistema pode excluir qualquer dado do banco;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de eventos;
+* Usuários não podem ter endereços de e-mail, nomes de usuários e CPFs repetidos;
 * Somente usuários amigos podem ser convidados para eventos;
 * Somente convidados tem acesso ao evento e à lista de presentes do evento;
 * Somente usuário criador de determinado evento pode alterá-lo, bem como determinar os convidados;
