@@ -103,7 +103,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Marcar comparecimento a evento
 - [ ] Marcar item de lista como comprado
 - [ ] Sortear amigo secreto
-- [ ] Determinar nível de visão da lista (todos os amigos ou apenas convidados)
+- [ ] Determinar nível de visão do evento (todos os amigos ou apenas convidados)
 - [ ] Mostrar recomendações de presentes baseados em listas anteriores e interesses do usuário
 - [ ] Gerar gráficos e/ou relatórios de usuários por idade
 - [ ] Gerar gráficos e/ou relatórios de usuários por sexo
