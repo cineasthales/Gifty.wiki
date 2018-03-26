@@ -115,13 +115,15 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Gerar gráficos e/ou relatórios de eventos por época do ano
 - [ ] Gerar gráficos e/ou relatórios de listas por tipos de itens
 - [ ] Gerar gráficos e/ou relatórios de itens comprados por lista
-- [ ] Gerar gráficos e/ou relatórios de acessos por empresa
+- [ ] Gerar gráficos e/ou relatórios de cliques em anúncios de empresas por época
+- [ ] Gerar gráficos e/ou relatórios de cliques em itens por empresas
 
 **REQUISITOS NÃO FUNCIONAIS**
 
 Os requisitos não funcionais abaixo descrevem as restrições deste sistema quanto aos níveis de usuário e quanto à plataforma para sua execução.
 
 * Somente Administrador de Sistema pode excluir qualquer dado do banco;
+* Somente Administrador de Sistema pode cadastrar e atualizar empresas parceiras;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de eventos;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de interesses de usuários;
 * Usuários não podem ter endereços de e-mail, nomes de usuários e CPFs repetidos;
@@ -143,4 +145,4 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 
 **DIAGRAMA ENTIDADE-RELACIONAMENTO**
 
-O diagrama entidade-relacionamento projeta o banco de dados de acordo com as necessidades do sistema. Estão previstas tabelas para usuários, empresas, endereços, telefones, eventos, tipos de eventos e itens de listas. Além disso, os relacionamentos M:N geram as tabelas amizades, convidados e listas.
+O diagrama entidade-relacionamento projeta o banco de dados de acordo com as necessidades do sistema. Estão previstas tabelas para usuários, endereços, telefones, interesses, empresas, anúncios, eventos, tipos de eventos, itens de listas, cliques em anúncios e cliques em itens. Além disso, os relacionamentos M:N geram as tabelas usuários_interesses, amizades, convidados e listas. Para mais detalhes, clique na imagem abaixo.
