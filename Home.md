@@ -22,7 +22,7 @@ Desenvolver um *software* que abarque o controle de particularidades de listas d
 
 Os objetivos específicos deste projeto detalham as diferentes metas para a concretização do objetivo geral.
 
-- [x] Estruturar proposta de projeto (Proposta);
+- [ ] Estruturar proposta de projeto (Proposta);
 - [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
 - [ ] Realizar revisão teórica para possibilitar o desenvolvimento do trabalho (Revisão Teórica);
 - [ ] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
