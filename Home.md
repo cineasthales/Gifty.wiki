@@ -107,7 +107,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Marcar comparecimento a evento
 - [ ] Marcar item de lista como comprado
 - [ ] Determinar nível de visão do evento
-- [ ] Mostrar recomendações de presentes baseados em listas anteriores e em interesses do usuário
+- [ ] Mostrar recomendações de presentes baseados em interesses do usuário
 - [ ] Gerar gráficos e/ou relatórios de usuários por idade
 - [ ] Gerar gráficos e/ou relatórios de usuários por sexo
 - [ ] Gerar gráficos e/ou relatórios de usuários por localidade (cidade e UF)
