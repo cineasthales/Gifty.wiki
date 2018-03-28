@@ -141,7 +141,7 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Não podem ter eventos ativos do mesmo tipo de um mesmo usuário;
 * A área interna só será acessível após o *login* de um usuário previamente cadastrado;
 * Usuários só poderão ter acesso liberado após cinco tentativas falhas de login com alteração de senha;
-* O sistema executará somente em navegadores *web* e sistemas operacionais Android.
+* O sistema executará somente em navegadores *web* e em sistemas operacionais Android.
 
 **DIAGRAMA ENTIDADE-RELACIONAMENTO**
 
