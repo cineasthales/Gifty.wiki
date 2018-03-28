@@ -135,7 +135,7 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Convidados não poderão marcar comparecimento a evento após a data limite estabelecida pelo criador dele;
 * Convidados não poderão visualizar quem comprou os itens da lista (exceto os que comprou);
 * Convidados não poderão marcar como comprados mais do que o número de itens máximo por usuário determinado pelo criador do evento;
-* Endereços somente podem ser cadastrados via API de endereços;
+* Endereços somente podem ser cadastrados via API de CEP;
 * Produtos somente podem ser cadastrados via API de produtos;
 * Usuários podem ter no máximo dez eventos ativos;
 * Não podem ter eventos ativos do mesmo tipo de um mesmo usuário;
