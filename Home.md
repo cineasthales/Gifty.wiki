@@ -23,8 +23,8 @@ Desenvolver um *software* que abarque o controle de particularidades de listas d
 Os objetivos específicos deste projeto detalham as diferentes metas para a concretização do objetivo geral.
 
 - [ ] Estruturar proposta de projeto (Proposta);
+- [ ] Realizar pesquisa que abranja revisão teórica, estudo de APIs e busca de sistemas similares para possibilitar o desenvolvimento do trabalho (Pesquisa);
 - [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
-- [ ] Realizar revisão teórica para possibilitar o desenvolvimento do trabalho (Revisão Teórica);
 - [ ] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
 - [ ] Criar e desenvolver as models para possibilitar cadastro, atualização e exclusão de dados do banco (Models);
 - [ ] Criar e desenvolver as views de conteúdos secundários das páginas (Views Secundárias);
@@ -44,8 +44,8 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Etapa                 | Até 30/03 | Até 11/05 | Até 24/06 | TCC II |
 | --------------------- | --------- | --------- | --------- | ------ |
 | Proposta              | X         |           |           |        |
+| Pesquisa              |           | X         | X         |        |
 | Relatório             |           | X         | X         |        |
-| Revisão Teórica       |           | X         | X         |        |
 | Banco de Dados        |           | X         |           |        |
 | Models                |           |           | X         |        |
 | Views Secundárias     |           |           | X         |        |
