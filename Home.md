@@ -23,7 +23,7 @@ Desenvolver um *software* que abarque o controle de particularidades de listas d
 Os objetivos específicos deste projeto detalham as diferentes metas para a concretização do objetivo geral.
 
 - [ ] Estruturar proposta de projeto (Proposta);
-- [ ] Realizar pesquisa que abranja revisão teórica, estudo de APIs e busca de sistemas similares para possibilitar o desenvolvimento do trabalho (Pesquisa);
+- [ ] Realizar pesquisa que abranja revisão teórica, estudo de ferramentas (APIs, Frameworks e Bibliotecas) e busca de sistemas similares para possibilitar o desenvolvimento do trabalho (Pesquisa);
 - [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
 - [ ] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
 - [ ] Criar e desenvolver as models para possibilitar cadastro, atualização e exclusão de dados do banco (Models);
