@@ -63,29 +63,35 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 
 - [ ] Cadastrar usuários
-- [ ] Cadastrar empresas
 - [ ] Cadastrar endereços
 - [ ] Cadastrar telefones
 - [ ] Cadastrar eventos
 - [ ] Cadastrar tipos de eventos
 - [ ] Cadastrar itens de listas de presentes
 - [ ] Cadastrar listas de presentes
+- [ ] Cadastrar interesses
+- [ ] Cadastrar empresas
+- [ ] Cadastrar anúncios
 - [ ] Atualizar usuários
-- [ ] Atualizar empresas
 - [ ] Atualizar endereços
 - [ ] Atualizar telefones
 - [ ] Atualizar eventos
 - [ ] Atualizar tipos de eventos
 - [ ] Atualizar itens de listas de presentes
 - [ ] Atualizar listas de presentes
+- [ ] Atualizar interesses
+- [ ] Atualizar empresas
+- [ ] Atualizar anúncios
 - [ ] Excluir usuários
-- [ ] Excluir empresas
 - [ ] Excluir endereços
 - [ ] Excluir telefones
 - [ ] Excluir eventos
 - [ ] Excluir tipos de eventos
 - [ ] Excluir itens de listas de presentes
 - [ ] Excluir listas de presentes
+- [ ] Excluir interesses
+- [ ] Excluir empresas
+- [ ] Excluir anúncios
 - [ ] Organizar amigos por nome
 - [ ] Organizar amigos por data de início da amizade
 - [ ] Organizar eventos por data e hora do evento
@@ -107,6 +113,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Marcar comparecimento a evento
 - [ ] Marcar item de lista como comprado
 - [ ] Determinar nível de visão do evento
+- [ ] Registrar cliques em itens
+- [ ] Registrar cliques em anúncios
 - [ ] Mostrar recomendações de presentes baseados em interesses do usuário
 - [ ] Gerar gráficos e/ou relatórios de usuários por idade
 - [ ] Gerar gráficos e/ou relatórios de usuários por sexo
