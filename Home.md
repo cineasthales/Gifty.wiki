@@ -12,7 +12,7 @@ Edécio Fernando Iepsen
 
 **MOTIVAÇÃO/JUSTIFICATIVA**
 
-Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, aniversários, casamentos, formaturas, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente, sem risco de repetição e sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé e Facebook). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir um aplicativo Android, comunicando-se com o banco de dados via *webservice*. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
+Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, aniversários, casamentos, formaturas, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente, sem risco de repetição e sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SGBD mySQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé e Facebook). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir parte do sistema em um aplicativo Android, comunicando-se com o banco de dados via *webservice*. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
 
 **OBJETIVO GERAL**
 
@@ -22,7 +22,7 @@ Desenvolver um *software* que abarque o controle de particularidades de listas d
 
 Os objetivos específicos deste projeto detalham as diferentes metas para a concretização do objetivo geral.
 
-- [ ] Estruturar proposta de projeto (Proposta);
+- [x] Estruturar proposta de projeto (Proposta);
 - [ ] Realizar pesquisa que abranja revisão teórica, estudo de ferramentas (APIs, Frameworks e Bibliotecas) e busca de sistemas similares para possibilitar o desenvolvimento do trabalho (Pesquisa);
 - [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
 - [ ] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
@@ -41,13 +41,13 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 
 O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos específicos acima descritos (todas as datas estão no ano de 2018 e são baseadas nas datas de bancas e de entregas previamente estabelecidas):
 
-| Etapa                 | Até 30/03 | Até 11/05 | Até 24/06 | TCC II |
+| Etapa                 | Até 01/04 | Até 12/05 | Até 25/06 | TCC II |
 | --------------------- | --------- | --------- | --------- | ------ |
 | Proposta              | X         |           |           |        |
 | Pesquisa              |           | X         | X         |        |
 | Relatório             |           | X         | X         |        |
 | Banco de Dados        |           | X         |           |        |
-| Models                |           |           | X         |        |
+| Models                |           | X         |           |        |
 | Views Secundárias     |           |           | X         |        |
 | Views Principais      |           |           | X         |        |
 | Controllers           |           |           | X         |        |
@@ -92,6 +92,10 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Excluir interesses
 - [ ] Excluir empresas
 - [ ] Excluir anúncios
+- [ ] Vincular usuários (amizade)
+- [ ] Desvincular usuários (desfazer amizade)
+- [ ] Bloquear amigo
+- [ ] Desbloquear amigo
 - [ ] Organizar amigos por nome
 - [ ] Organizar amigos por data de início da amizade
 - [ ] Organizar eventos por data e hora do evento
@@ -105,17 +109,13 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Organizar itens de lista por preço
 - [ ] Organizar itens de lista por prioridade (ranking)
 - [ ] Organizar itens de lista por data de inserção
-- [ ] Vincular usuários (amizade)
-- [ ] Desvincular usuários (desfazer amizade)
-- [ ] Bloquear amigo
-- [ ] Desbloquear amigo
 - [ ] Convidar amigos para evento
 - [ ] Marcar comparecimento a evento
 - [ ] Marcar item de lista como comprado
 - [ ] Determinar nível de visão do evento
 - [ ] Registrar cliques em itens
 - [ ] Registrar cliques em anúncios
-- [ ] Mostrar recomendações de presentes baseados em interesses do usuário
+- [ ] Mostrar recomendações de itens baseados em interesses do usuário
 - [ ] Gerar gráficos e/ou relatórios de usuários por idade
 - [ ] Gerar gráficos e/ou relatórios de usuários por sexo
 - [ ] Gerar gráficos e/ou relatórios de usuários por localidade (cidade e UF)
@@ -140,7 +140,7 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Somente usuário criador de determinado evento pode alterá-lo, bem como determinar os convidados;
 * Somente usuário criador de determinado evento pode alterar os itens vinculados à lista de presentes deste;
 * Somente usuário criador de determinado evento não poderá visualizar quantos e quais dos itens foram comprados;
-* Convidados não poderão marcar comparecimento a evento após a data limite estabelecida pelo criador dele;
+* Convidados não poderão marcar comparecimento a evento após a data limite estabelecida pelo criador;
 * Convidados não poderão visualizar quem comprou os itens da lista (exceto os que comprou);
 * Convidados não poderão marcar como comprados mais do que o número de itens máximo por usuário determinado pelo criador do evento;
 * Endereços somente podem ser cadastrados via API de CEP;
