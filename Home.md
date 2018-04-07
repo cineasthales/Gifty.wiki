@@ -1,6 +1,6 @@
 ![Logo Senac](https://sisdia.abmes.org.br/images/logo/5000_Logo.jpg)
 
-# Dados do Projeto
+# PROJETO
 
 ## TÍTULO
 
