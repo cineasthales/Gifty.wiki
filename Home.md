@@ -1,14 +1,16 @@
 ![Logo Senac](https://sisdia.abmes.org.br/images/logo/5000_Logo.jpg)
 
-# **TÍTULO**
+# Dados do Projeto
+
+## TÍTULO
 
 Gifty - Sistema de Controle de Listas de Presentes
 
-**ALUNO**
+## ALUNO
 
 Thales Cézar Castro
 
-**ORIENTADOR**
+## ORIENTADOR
 
 Edécio Fernando Iepsen
 
@@ -16,11 +18,13 @@ Edécio Fernando Iepsen
 
 Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, aniversários, casamentos, formaturas, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente, sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SGBD mySQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé e Facebook). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir parte do sistema em um aplicativo Android, comunicando-se com o banco de dados via *webservice*. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
 
-**OBJETIVO GERAL**
+# OBJETIVOS
+
+## OBJETIVO GERAL
 
 Desenvolver um *software* que abarque o controle de particularidades de listas de presentes de ocasiões de variados tipos, bem como um relatório e um artigo que detalhem este desenvolvimento.
 
-**OBJETIVOS ESPECÍFICOS**
+## OBJETIVOS ESPECÍFICOS
 
 Os objetivos específicos deste projeto detalham as diferentes metas para a concretização do objetivo geral.
 
@@ -39,7 +43,7 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
 - [ ] Revisar o artigo e toda a implantação do projeto, realizando correções finais em front-end e em back-end (Revisão).
 
-**CRONOGRAMA**
+# CRONOGRAMA
 
 O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos específicos acima descritos. Todos os prazos estão no ano de 2018 e são baseados nas datas de bancas e de entregas previamente estabelecidas. As datas de TCC II ainda serão definidas, portanto a representação, por enquanto, é por um número correspondente à banca ou à entrega da disciplina.
 
@@ -60,7 +64,9 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Aplicativo Móvel      |           |           |           |         |         | X       |
 | Revisão               |           |           |           |         |         | X       |
 
-**REQUISITOS FUNCIONAIS**
+# ANÁLISE DE REQUISITOS
+
+## REQUISITOS FUNCIONAIS
 
 Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 
@@ -128,7 +134,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Gerar gráficos e/ou relatórios de cliques em anúncios de empresas por época
 - [ ] Gerar gráficos e/ou relatórios de cliques em itens por empresas
 
-**REQUISITOS NÃO FUNCIONAIS**
+## REQUISITOS NÃO FUNCIONAIS
 
 Os requisitos não funcionais abaixo descrevem as restrições deste sistema quanto aos níveis de usuário e quanto à plataforma para sua execução.
 
@@ -153,7 +159,7 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Usuários só poderão ter acesso liberado após cinco tentativas falhas de login com alteração de senha;
 * O sistema executará somente em navegadores *web* e em sistemas operacionais Android.
 
-**DIAGRAMA ENTIDADE-RELACIONAMENTO**
+# DIAGRAMA ENTIDADE-RELACIONAMENTO
 
 O diagrama entidade-relacionamento projeta o banco de dados de acordo com as necessidades do sistema. Estão previstas tabelas para usuários, endereços, telefones, interesses, empresas, anúncios, eventos, tipos de eventos, itens de listas, cliques em anúncios e cliques em itens. Além disso, os relacionamentos M:N geram as tabelas usuários_interesses, amizades, convidados e listas.
 
