@@ -113,9 +113,9 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Marcar comparecimento a evento
 - [ ] Marcar item de lista como comprado
 - [ ] Determinar nível de visão do evento
-- [ ] Registrar cliques em itens
+- [ ] Registrar cliques em empresas
 - [ ] Registrar cliques em anúncios
-- [ ] Mostrar recomendações de itens baseados em interesses do usuário
+- [ ] Mostrar recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
 - [ ] Gerar gráficos e/ou relatórios de usuários por idade
 - [ ] Gerar gráficos e/ou relatórios de usuários por sexo
 - [ ] Gerar gráficos e/ou relatórios de usuários por localidade (cidade e UF)
