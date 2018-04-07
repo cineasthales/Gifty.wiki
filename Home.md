@@ -59,9 +59,9 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Revisão               |           |           |           |         |         | X       |
 
 Obs:
-* TCC II¹ - primeira banca de TCC II (data a definir)
-* TCC II² - segunda banca de TCC II (data a definir)
-* TCC II³ - terceira banca de TCC II (data a definir)
+- TCC II¹ - primeira banca de TCC II (data a definir)
+- TCC II² - segunda banca de TCC II (data a definir)
+- TCC II³ - terceira banca de TCC II (data a definir)
 
 **REQUISITOS FUNCIONAIS**
 
