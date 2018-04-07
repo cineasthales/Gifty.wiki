@@ -39,7 +39,7 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 
 **CRONOGRAMA**
 
-O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos específicos acima descritos (todas as datas estão no ano de 2018 e são baseadas nas datas de bancas e de entregas previamente estabelecidas).
+O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos específicos acima descritos. Todos os prazos estão no ano de 2018 e são baseados nas datas de bancas e de entregas previamente estabelecidas. As datas de TCC II ainda serão definidas, representados, por enquanto, por um número correspondente à banca da disciplina.
 
 | Etapa                 | Até 01/04 | Até 12/05 | Até 25/06 | TCC II¹ | TCC II² | TCC II³ |
 | --------------------- | --------- | --------- | --------- | ------- | ------- | ------- |
@@ -57,11 +57,6 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Gráficos e Relatórios |           |           |           |         | X       |         |
 | Aplicativo Móvel      |           |           |           |         |         | X       |
 | Revisão               |           |           |           |         |         | X       |
-
-Obs:
-- TCC II¹ - primeira banca de TCC II (data a definir)
-- TCC II² - segunda banca de TCC II (data a definir)
-- TCC II³ - terceira banca de TCC II (data a definir)
 
 **REQUISITOS FUNCIONAIS**
 
