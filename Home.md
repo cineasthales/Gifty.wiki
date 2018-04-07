@@ -1,16 +1,16 @@
 ![Logo Senac](https://sisdia.abmes.org.br/images/logo/5000_Logo.jpg)
 
-# PROJETO
+# Projeto
 
-## TÍTULO
+## Título
 
 Gifty - Sistema de Controle de Listas de Presentes
 
-## ALUNO
+## Aluno
 
 Thales Cézar Castro
 
-## ORIENTADOR
+## Orientador
 
 Edécio Fernando Iepsen
 
