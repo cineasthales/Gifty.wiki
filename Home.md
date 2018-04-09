@@ -80,7 +80,6 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Cadastrar interesses
 - [ ] Cadastrar empresas
 - [ ] Cadastrar anúncios
-- [ ] Cadastrar notificações
 - [ ] Atualizar usuários
 - [ ] Atualizar endereços
 - [ ] Atualizar telefones
@@ -91,7 +90,6 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Atualizar interesses
 - [ ] Atualizar empresas
 - [ ] Atualizar anúncios
-- [ ] Atualizar notificações
 - [ ] Excluir usuários
 - [ ] Excluir endereços
 - [ ] Excluir telefones
@@ -102,7 +100,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Excluir interesses
 - [ ] Excluir empresas
 - [ ] Excluir anúncios
-- [ ] Excluir notificações
+- [ ] Receber notificações
 - [ ] Vincular usuários (amizade)
 - [ ] Desvincular usuários (desfazer amizade)
 - [ ] Bloquear amigo
