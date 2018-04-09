@@ -100,6 +100,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Excluir interesses
 - [ ] Excluir empresas
 - [ ] Excluir anúncios
+- [ ] Vincular interesses
 - [ ] Receber notificações
 - [ ] Vincular usuários (amizade)
 - [ ] Desvincular usuários (desfazer amizade)
