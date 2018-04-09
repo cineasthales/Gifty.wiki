@@ -75,8 +75,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Cadastrar telefones
 - [ ] Cadastrar eventos
 - [ ] Cadastrar tipos de eventos
-- [ ] Cadastrar itens de listas de presentes
 - [ ] Cadastrar listas de presentes
+- [ ] Cadastrar itens de listas
 - [ ] Cadastrar interesses
 - [ ] Cadastrar empresas
 - [ ] Cadastrar anúncios
@@ -85,8 +85,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Atualizar telefones
 - [ ] Atualizar eventos
 - [ ] Atualizar tipos de eventos
-- [ ] Atualizar itens de listas de presentes
 - [ ] Atualizar listas de presentes
+- [ ] Atualizar itens de listas
 - [ ] Atualizar interesses
 - [ ] Atualizar empresas
 - [ ] Atualizar anúncios
@@ -95,8 +95,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Excluir telefones
 - [ ] Excluir eventos
 - [ ] Excluir tipos de eventos
-- [ ] Excluir itens de listas de presentes
 - [ ] Excluir listas de presentes
+- [ ] Excluir itens de listas
 - [ ] Excluir interesses
 - [ ] Excluir empresas
 - [ ] Excluir anúncios
