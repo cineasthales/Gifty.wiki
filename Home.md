@@ -121,7 +121,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Registrar log de ações de usuários
 - [ ] Registrar log de ações em eventos
 - [ ] Vincular interesses a usuários
-- [ ] Visualizar recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
+- [ ] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
 - [ ] Organizar amigos por nome
 - [ ] Organizar amigos por data de início da amizade
 - [ ] Organizar eventos por data e hora
@@ -174,8 +174,16 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Usuários que falharam no *login* cinco vezes seguidas só poderão ter acesso liberado novamente após alteração de senha;
 * O sistema executará somente em navegadores *web* e em sistemas operacionais Android.
 
-# Diagrama Entidade-Relacionamento
+# Diagramas
+
+## Diagrama Entidade-Relacionamento
 
 O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com as necessidades deste sistema. Estão previstas tabelas para usuários, endereços, telefones, tipos de interesses, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
 
 ![ER Gifty](http://thalescastro.16mb.com/er3.png)
+
+## Diagrama de Casos de Uso
+
+O diagrama de casos de uso a seguir destaca os papéis de Administrador de Sistema, Usuário, Anfitrião e Convidado, bem como quais recursos do sistema são destinados a cada um. Importante destacar que Anfitrião e Convidado são herdeiros das funcionalidades de Usuário, dependendo do evento.
+
+![Casos de Uso Gifty](http://thalescastro.16mb.com/uc1.png)
