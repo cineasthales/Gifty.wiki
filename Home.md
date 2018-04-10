@@ -64,7 +64,7 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Aplicativo Móvel      |           |           |           |         |         | X       |
 | Revisão               |           |           |           |         |         | X       |
 
-# Análise de Requisitos
+# Levantamento de Requisitos
 
 ## Requisitos Funcionais
 
