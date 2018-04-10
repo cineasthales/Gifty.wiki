@@ -140,7 +140,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 
 ## Requisitos Não Funcionais
 
-Os requisitos não funcionais abaixo descrevem as restrições deste sistema quanto aos níveis de usuário e quanto à plataforma para a sua execução.
+Os requisitos não funcionais abaixo descrevem as restrições deste sistema quanto aos tipos de usuário e quanto à plataforma para a sua execução.
 
 * Somente Administrador de Sistema pode excluir qualquer dado do banco;
 * Somente Administrador de Sistema pode cadastrar e atualizar empresas;
@@ -166,6 +166,6 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 
 # Diagrama Entidade-Relacionamento
 
-O diagrama entidade-relacionamento projeta o banco de dados de acordo com as necessidades do sistema. Estão previstas tabelas para usuários, endereços, telefones, tipos de interesses, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em itens. Além disso, os relacionamentos M:N geram as tabelas interesses, amizades, convidados e listas. (A ATUALIZAR)
+O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com as necessidades deste sistema. Estão previstas tabelas para usuários, endereços, telefones, tipos de interesses, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
 
-![ER Gifty](http://thalescastro.16mb.com/er2.png)
+![ER Gifty](http://thalescastro.16mb.com/er3.png)
