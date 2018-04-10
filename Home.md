@@ -1,6 +1,6 @@
 ![Logo Senac](https://sisdia.abmes.org.br/images/logo/5000_Logo.jpg)
 
-# Projeto
+# Dados Gerais do Projeto
 
 ## Título
 
@@ -16,7 +16,7 @@ Edécio Fernando Iepsen
 
 # Motivação / Justificativa
 
-Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, aniversários, casamentos, formaturas, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente, sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SGBD mySQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé e Facebook). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir parte do sistema em um aplicativo Android, comunicando-se com o banco de dados via *webservice*. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
+Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, casamentos, formaturas, aniversários, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente, sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SGBD mySQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé, Facebook). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir parte do sistema em um aplicativo Android, comunicando-se com o banco de dados via *webservice*. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
 
 # Objetivos
 
@@ -29,19 +29,19 @@ Desenvolver um *software* que abarque o controle de particularidades de listas d
 Os objetivos específicos deste projeto detalham as diferentes metas para a concretização do objetivo geral.
 
 - [x] Estruturar proposta de projeto (Proposta);
-- [ ] Realizar pesquisa que abranja revisão teórica, estudo de ferramentas (APIs, Frameworks e Bibliotecas) e busca de sistemas similares para possibilitar o desenvolvimento do trabalho (Pesquisa);
+- [ ] Realizar pesquisa para possibilitar o desenvolvimento do trabalho, que abranja revisão teórica, estudo de ferramentas (APIs, *frameworks* e bibliotecas) e busca de sistemas similares (Pesquisa);
 - [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
 - [ ] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
-- [ ] Criar e desenvolver as models para possibilitar cadastro, atualização e exclusão de dados do banco (Models);
-- [ ] Criar e desenvolver as views de conteúdos secundários das páginas (Views Secundárias);
-- [ ] Criar e desenvolver as views de conteúdos principais das páginas (Views Principais);
-- [ ] Criar e desenvolver as controllers para intermediar views e models (Controllers);
+- [ ] Criar e desenvolver as *models* para possibilitar busca, cadastro, atualização e exclusão de dados do banco (Models);
+- [ ] Criar e desenvolver as *views* de conteúdos secundários das páginas (Views Secundárias);
+- [ ] Criar e desenvolver as *views* de conteúdos principais das páginas (Views Principais);
+- [ ] Criar e desenvolver as *controllers* para intermediar *views* e *models* (Controllers);
 - [ ] Criar e desenvolver artigo detalhando o trabalho em TCC II (Artigo);
-- [ ] Criar a rotina básica de login (Login);
+- [ ] Criar a rotina básica de *login* (Login);
 - [ ] Implantar as restrições de acesso para usuários (Restrições);
 - [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
 - [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
-- [ ] Revisar o artigo e toda a implantação do projeto, realizando correções finais em front-end e em back-end (Revisão).
+- [ ] Revisar o artigo e toda a implantação do projeto, realizando correções finais em *front-end* e em *back-end* (Revisão).
 
 # Cronograma
 
@@ -76,8 +76,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Cadastrar eventos
 - [ ] Cadastrar tipos de eventos
 - [ ] Cadastrar listas de presentes
-- [ ] Cadastrar itens de listas
-- [ ] Cadastrar interesses
+- [ ] Cadastrar itens
+- [ ] Cadastrar tipos de interesses
 - [ ] Cadastrar empresas
 - [ ] Cadastrar anúncios
 - [ ] Atualizar usuários
@@ -86,8 +86,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Atualizar eventos
 - [ ] Atualizar tipos de eventos
 - [ ] Atualizar listas de presentes
-- [ ] Atualizar itens de listas
-- [ ] Atualizar interesses
+- [ ] Atualizar itens
+- [ ] Atualizar tipos de interesses
 - [ ] Atualizar empresas
 - [ ] Atualizar anúncios
 - [ ] Excluir usuários
@@ -96,14 +96,13 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Excluir eventos
 - [ ] Excluir tipos de eventos
 - [ ] Excluir listas de presentes
-- [ ] Excluir itens de listas
-- [ ] Excluir interesses
+- [ ] Excluir itens
+- [ ] Excluir tipos de interesses
 - [ ] Excluir empresas
 - [ ] Excluir anúncios
-- [ ] Vincular interesses
 - [ ] Receber notificações
-- [ ] Vincular usuários (amizade)
-- [ ] Desvincular usuários (desfazer amizade)
+- [ ] Fazer amizade
+- [ ] Desfazer amizade
 - [ ] Bloquear amigo
 - [ ] Desbloquear amigo
 - [ ] Organizar amigos por nome
@@ -116,53 +115,57 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Organizar eventos por data de criação do evento
 - [ ] Organizar itens de lista por nome
 - [ ] Organizar itens de lista por categoria
-- [ ] Organizar itens de lista por preço
-- [ ] Organizar itens de lista por prioridade (ranking)
+- [ ] Organizar itens de lista por melhor preço
+- [ ] Organizar itens de lista por prioridade
 - [ ] Organizar itens de lista por data de inserção
 - [ ] Convidar amigos para evento
+- [ ] Desfazer convite para evento
 - [ ] Marcar comparecimento a evento
+- [ ] Desmarcar comparecimento a evento
 - [ ] Marcar item de lista como comprado
-- [ ] Determinar nível de visão do evento
+- [ ] Desmarcar item de lista como comprado
 - [ ] Registrar cliques em empresas
 - [ ] Registrar cliques em anúncios
+- [ ] Vincular interesses a usuários
 - [ ] Mostrar recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
-- [ ] Gerar gráficos e/ou relatórios de usuários por idade
-- [ ] Gerar gráficos e/ou relatórios de usuários por sexo
-- [ ] Gerar gráficos e/ou relatórios de usuários por localidade (cidade e UF)
-- [ ] Gerar gráficos e/ou relatórios de eventos por tipo
-- [ ] Gerar gráficos e/ou relatórios de eventos por época do ano
-- [ ] Gerar gráficos e/ou relatórios de listas por tipos de itens
-- [ ] Gerar gráficos e/ou relatórios de itens comprados por lista
-- [ ] Gerar gráficos e/ou relatórios de cliques em anúncios de empresas por época
-- [ ] Gerar gráficos e/ou relatórios de cliques em itens por empresas
+- [ ] Visualizar gráfico e/ou relatório de usuários por idade
+- [ ] Visualizar gráfico e/ou relatório de usuários por sexo
+- [ ] Visualizar gráfico e/ou relatório de usuários por localidade (cidade e UF)
+- [ ] Visualizar gráfico e/ou relatório de eventos por tipo
+- [ ] Visualizar gráfico e/ou relatório de eventos por época do ano
+- [ ] Visualizar gráfico e/ou relatório de listas por tipos de itens
+- [ ] Visualizar gráfico e/ou relatório de itens comprados por lista
+- [ ] Visualizar gráfico e/ou relatório de cliques em anúncios de empresas por época
+- [ ] Visualizar gráfico e/ou relatório de cliques em itens por empresas
 
 ## Requisitos Não Funcionais
 
-Os requisitos não funcionais abaixo descrevem as restrições deste sistema quanto aos níveis de usuário e quanto à plataforma para sua execução.
+Os requisitos não funcionais abaixo descrevem as restrições deste sistema quanto aos níveis de usuário e quanto à plataforma para a sua execução.
 
 * Somente Administrador de Sistema pode excluir qualquer dado do banco;
-* Somente Administrador de Sistema pode cadastrar e atualizar empresas parceiras;
+* Somente Administrador de Sistema pode cadastrar e atualizar empresas;
+* Somente Administrador de Sistema pode cadastrar e atualizar anúncios;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de eventos;
-* Somente Administrador de Sistema pode cadastrar e atualizar tipos de interesses de usuários;
+* Somente Administrador de Sistema pode cadastrar e atualizar interesses;
 * Usuários não podem ter endereços de e-mail, nomes de usuários e CPFs repetidos;
 * Somente usuários amigos podem ser convidados para eventos;
 * Somente convidados tem acesso ao evento e à lista de presentes do evento;
-* Somente usuário criador de determinado evento pode alterá-lo, bem como determinar os convidados;
-* Somente usuário criador de determinado evento pode alterar os itens vinculados à lista de presentes deste;
-* Somente usuário criador de determinado evento não poderá visualizar quantos e quais dos itens foram comprados;
-* Convidados não poderão marcar comparecimento a evento após a data limite estabelecida pelo criador;
+* Somente usuário anfitrião de evento pode alterá-lo, bem como determinar os convidados;
+* Somente usuário anfitrião de evento pode alterar os itens vinculados à lista de presentes deste;
+* Somente usuário anfitrião de evento não poderá visualizar quantos e quais dos itens foram comprados;
+* Convidados não poderão marcar comparecimento a evento após a data limite estabelecida pelo anfitrião;
 * Convidados não poderão visualizar quem comprou os itens da lista (exceto os que comprou);
-* Convidados não poderão marcar como comprados mais do que o número de itens máximo por usuário determinado pelo criador do evento;
+* Convidados não poderão marcar como comprados mais do que o número de itens máximo por usuário determinado pelo anfitrião do evento;
 * Endereços somente podem ser cadastrados via API de CEP;
 * Produtos somente podem ser cadastrados via API de produtos;
 * Usuários podem ter no máximo dez eventos ativos;
 * Não podem ter eventos ativos do mesmo tipo de um mesmo usuário;
 * A área interna só será acessível após o *login* de um usuário previamente cadastrado;
-* Usuários só poderão ter acesso liberado após cinco tentativas falhas de login com alteração de senha;
+* Usuários só poderão ter acesso liberado após cinco tentativas falhas de *login* com alteração de senha;
 * O sistema executará somente em navegadores *web* e em sistemas operacionais Android.
 
 # Diagrama Entidade-Relacionamento
 
-O diagrama entidade-relacionamento projeta o banco de dados de acordo com as necessidades do sistema. Estão previstas tabelas para usuários, endereços, telefones, interesses, empresas, anúncios, eventos, tipos de eventos, itens de listas, cliques em anúncios e cliques em itens. Além disso, os relacionamentos M:N geram as tabelas usuários_interesses, amizades, convidados e listas.
+O diagrama entidade-relacionamento projeta o banco de dados de acordo com as necessidades do sistema. Estão previstas tabelas para usuários, endereços, telefones, tipos de interesses, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em itens. Além disso, os relacionamentos M:N geram as tabelas interesses, amizades, convidados e listas. (A ATUALIZAR)
 
 ![ER Gifty](http://thalescastro.16mb.com/er0001.png)
