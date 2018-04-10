@@ -155,6 +155,7 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de interesses;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de ações de usuários;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de ações em eventos;
+* Somente Administrador de Sistema pode atualizar itens;
 * Usuários não podem ter endereços de e-mail, nomes de usuários e CPFs repetidos;
 * Somente usuários amigos e sem bloqueio na amizade podem ser convidados para eventos;
 * Somente convidados tem acesso ao evento e à lista de presentes do evento;
