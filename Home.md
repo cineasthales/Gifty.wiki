@@ -31,7 +31,7 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [x] Estruturar proposta de projeto (Proposta);
 - [ ] Realizar pesquisa para possibilitar o desenvolvimento do trabalho, que abranja revisão teórica, estudo de ferramentas (APIs, *frameworks* e bibliotecas) e busca de sistemas similares (Pesquisa);
 - [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
-- [ ] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
+- [x] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
 - [ ] Criar e desenvolver as *models* para possibilitar busca, cadastro, atualização e exclusão de dados do banco (Models);
 - [ ] Criar e desenvolver as *views* de conteúdos secundários das páginas (Views Secundárias);
 - [ ] Criar e desenvolver as *views* de conteúdos principais das páginas (Views Principais);
@@ -75,49 +75,40 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Cadastrar telefones
 - [ ] Cadastrar eventos
 - [ ] Cadastrar tipos de eventos
-- [ ] Cadastrar listas de presentes
 - [ ] Cadastrar itens
 - [ ] Cadastrar tipos de interesses
 - [ ] Cadastrar empresas
 - [ ] Cadastrar anúncios
+- [ ] Cadastrar ações de usuários
+- [ ] Cadastrar ações de eventos
 - [ ] Atualizar usuários
 - [ ] Atualizar endereços
 - [ ] Atualizar telefones
 - [ ] Atualizar eventos
 - [ ] Atualizar tipos de eventos
-- [ ] Atualizar listas de presentes
 - [ ] Atualizar itens
 - [ ] Atualizar tipos de interesses
 - [ ] Atualizar empresas
 - [ ] Atualizar anúncios
+- [ ] Atualizar ações de usuários
+- [ ] Atualizar ações de eventos
 - [ ] Excluir usuários
 - [ ] Excluir endereços
 - [ ] Excluir telefones
 - [ ] Excluir eventos
 - [ ] Excluir tipos de eventos
-- [ ] Excluir listas de presentes
 - [ ] Excluir itens
 - [ ] Excluir tipos de interesses
 - [ ] Excluir empresas
 - [ ] Excluir anúncios
+- [ ] Excluir ações de usuários
+- [ ] Excluir ações de eventos
+- [ ] Adicionar itens à lista de presentes de evento
 - [ ] Receber notificações
 - [ ] Fazer amizade
 - [ ] Desfazer amizade
 - [ ] Bloquear amigo
 - [ ] Desbloquear amigo
-- [ ] Organizar amigos por nome
-- [ ] Organizar amigos por data de início da amizade
-- [ ] Organizar eventos por data e hora do evento
-- [ ] Organizar eventos por nome de local
-- [ ] Organizar eventos por título do evento
-- [ ] Organizar eventos por tipo de evento
-- [ ] Organizar eventos por data limite de confirmação
-- [ ] Organizar eventos por data de criação do evento
-- [ ] Organizar itens de lista por nome
-- [ ] Organizar itens de lista por categoria
-- [ ] Organizar itens de lista por melhor preço
-- [ ] Organizar itens de lista por prioridade
-- [ ] Organizar itens de lista por data de inserção
 - [ ] Convidar amigos para evento
 - [ ] Desfazer convite para evento
 - [ ] Marcar comparecimento a evento
@@ -126,8 +117,22 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Desmarcar item de lista como comprado
 - [ ] Registrar cliques em empresas
 - [ ] Registrar cliques em anúncios
+- [ ] Registrar log de ações de usuários
+- [ ] Registrar log de ações em eventos
 - [ ] Vincular interesses a usuários
-- [ ] Mostrar recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
+- [ ] Visualizar recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
+- [ ] Organizar amigos por nome
+- [ ] Organizar amigos por data de início da amizade
+- [ ] Organizar eventos por data e hora
+- [ ] Organizar eventos por local
+- [ ] Organizar eventos por título
+- [ ] Organizar eventos por tipo de evento
+- [ ] Organizar eventos por data limite de confirmação
+- [ ] Organizar itens de lista por nome
+- [ ] Organizar itens de lista por categoria
+- [ ] Organizar itens de lista por preço
+- [ ] Organizar itens de lista por prioridade
+- [ ] Organizar itens de lista por data de adição na lista
 - [ ] Visualizar gráfico e/ou relatório de usuários por idade
 - [ ] Visualizar gráfico e/ou relatório de usuários por sexo
 - [ ] Visualizar gráfico e/ou relatório de usuários por localidade (cidade e UF)
