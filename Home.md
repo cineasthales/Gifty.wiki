@@ -79,8 +79,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Cadastrar tipos de interesses
 - [ ] Cadastrar empresas
 - [ ] Cadastrar anúncios
-- [ ] Cadastrar ações de usuários
-- [ ] Cadastrar ações de eventos
+- [ ] Cadastrar tipos de ações de usuários
+- [ ] Cadastrar tipos de ações de eventos
 - [ ] Atualizar usuários
 - [ ] Atualizar endereços
 - [ ] Atualizar telefones
@@ -90,8 +90,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Atualizar tipos de interesses
 - [ ] Atualizar empresas
 - [ ] Atualizar anúncios
-- [ ] Atualizar ações de usuários
-- [ ] Atualizar ações de eventos
+- [ ] Atualizar tipos de ações de usuários
+- [ ] Atualizar tipos de ações de eventos
 - [ ] Excluir usuários
 - [ ] Excluir endereços
 - [ ] Excluir telefones
@@ -101,8 +101,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Excluir tipos de interesses
 - [ ] Excluir empresas
 - [ ] Excluir anúncios
-- [ ] Excluir ações de usuários
-- [ ] Excluir ações de eventos
+- [ ] Excluir tipos de ações de usuários
+- [ ] Excluir tipos de ações de eventos
 - [ ] Adicionar itens à lista de presentes de evento
 - [ ] Receber notificações
 - [ ] Fazer amizade
@@ -151,18 +151,20 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Somente Administrador de Sistema pode cadastrar e atualizar empresas;
 * Somente Administrador de Sistema pode cadastrar e atualizar anúncios;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de eventos;
-* Somente Administrador de Sistema pode cadastrar e atualizar interesses;
+* Somente Administrador de Sistema pode cadastrar e atualizar tipos de interesses;
+* Somente Administrador de Sistema pode cadastrar e atualizar tipos de ações de usuários;
+* Somente Administrador de Sistema pode cadastrar e atualizar tipos de ações em eventos;
 * Usuários não podem ter endereços de e-mail, nomes de usuários e CPFs repetidos;
 * Somente usuários amigos podem ser convidados para eventos;
 * Somente convidados tem acesso ao evento e à lista de presentes do evento;
 * Somente usuário anfitrião de evento pode alterá-lo, bem como determinar os convidados;
-* Somente usuário anfitrião de evento pode alterar os itens vinculados à lista de presentes deste;
-* Somente usuário anfitrião de evento não poderá visualizar quantos e quais dos itens foram comprados;
+* Somente usuário anfitrião de evento pode adicionar itens à lista de presentes deste;
+* Usuário anfitrião de evento não poderá visualizar quantos e quais dos itens foram comprados;
 * Convidados não poderão marcar comparecimento a evento após a data limite estabelecida pelo anfitrião;
-* Convidados não poderão visualizar quem comprou os itens da lista (exceto os que comprou);
+* Convidados não poderão visualizar quem comprou os itens da lista de presentes (exceto os que comprou);
 * Convidados não poderão marcar como comprados mais do que o número de itens máximo por usuário determinado pelo anfitrião do evento;
 * Endereços somente podem ser cadastrados via API de CEP;
-* Produtos somente podem ser cadastrados via API de produtos;
+* Itens somente podem ser cadastrados via API de produtos;
 * Usuários podem ter no máximo dez eventos ativos;
 * Não podem ter eventos ativos do mesmo tipo de um mesmo usuário;
 * A área interna só será acessível após o *login* de um usuário previamente cadastrado;
