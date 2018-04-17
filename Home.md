@@ -32,7 +32,7 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [ ] Realizar pesquisa para possibilitar o desenvolvimento do trabalho, que abranja revisão teórica, estudo de ferramentas (APIs, *frameworks* e bibliotecas) e busca de sistemas similares (Pesquisa);
 - [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
 - [x] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
-- [ ] Criar e desenvolver as *models* para possibilitar busca, cadastro, atualização e exclusão de dados do banco (Models);
+- [x] Criar e desenvolver as *models* para possibilitar busca, cadastro, atualização e exclusão de dados do banco (Models);
 - [ ] Criar e desenvolver as *views* de conteúdos secundários das páginas (Views Secundárias);
 - [ ] Criar e desenvolver as *views* de conteúdos principais das páginas (Views Principais);
 - [ ] Criar e desenvolver as *controllers* para intermediar *views* e *models* (Controllers);
