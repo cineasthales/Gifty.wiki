@@ -29,16 +29,15 @@ Desenvolver um *software* que abarque o controle de particularidades de listas d
 Os objetivos específicos deste projeto detalham as diferentes metas para a concretização do objetivo geral.
 
 - [x] Estruturar proposta de projeto (Proposta);
-- [ ] Realizar pesquisa para possibilitar o desenvolvimento do trabalho, que abranja revisão teórica, estudo de ferramentas (APIs, *frameworks* e bibliotecas) e busca de sistemas similares (Pesquisa);
-- [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
 - [x] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
 - [x] Criar e desenvolver as *models* para possibilitar busca, cadastro, atualização e exclusão de dados do banco (Models);
-- [ ] Criar e desenvolver as *views* de conteúdos secundários das páginas (Views Secundárias);
-- [ ] Criar e desenvolver as *views* de conteúdos principais das páginas (Views Principais);
+- [ ] Realizar pesquisa para possibilitar o desenvolvimento do trabalho, que abranja revisão teórica, estudo de ferramentas (APIs, *frameworks* e bibliotecas) e busca de sistemas similares (Pesquisa);
+- [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
+- [ ] Criar e desenvolver as *views* de conteúdos secundários e principais das páginas (Views);
 - [ ] Criar e desenvolver as *controllers* para intermediar *views* e *models* (Controllers);
+- [ ] Criar e desenvolver as rotinas relacionadas às recomendações de itens para listas (Recomendações);
+- [ ] Criar e desenvolver as rotinas relacionadas ao *login* e às restrições de acesso para usuários (Login e Restrições);
 - [ ] Criar e desenvolver artigo detalhando o trabalho em TCC II (Artigo);
-- [ ] Criar a rotina básica de *login* (Login);
-- [ ] Implantar as restrições de acesso para usuários (Restrições);
 - [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
 - [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
 - [ ] Revisar o artigo e toda a implantação do projeto, realizando correções finais em *front-end* e em *back-end* (Revisão).
@@ -50,16 +49,15 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Etapa                 | Até 01/04 | Até 12/05 | Até 25/06 | TCC II¹ | TCC II² | TCC II³ |
 | --------------------- | --------- | --------- | --------- | ------- | ------- | ------- |
 | Proposta              | X         |           |           |         |         |         |
-| Pesquisa              |           | X         | X         |         |         |         |
-| Relatório             |           | X         | X         |         |         |         |
 | Banco de Dados        |           | X         |           |         |         |         |
 | Models                |           | X         |           |         |         |         |
-| Views Secundárias     |           |           | X         |         |         |         |
-| Views Principais      |           |           | X         |         |         |         |
-| Controllers           |           |           | X         |         |         |         |
+| Pesquisa              |           | X         | X         |         |         |         |
+| Relatório             |           | X         | X         |         |         |         |
+| Views                 |           | X         | X         |         |         |         |
+| Controllers           |           | X         | X         |         |         |         |
+| Recomendações         |           |           | X         | X       |         |         |
+| Login e Restrições    |           |           | X         | X       |         |         |
 | Artigo                |           |           |           | X       | X       | X       |
-| Login                 |           |           |           | X       |         |         |
-| Restrições            |           |           |           | X       | X       |         |
 | Gráficos e Relatórios |           |           |           |         | X       |         |
 | Aplicativo Móvel      |           |           |           |         |         | X       |
 | Revisão               |           |           |           |         |         | X       |
@@ -105,7 +103,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Excluir tipos de ações em eventos
 - [ ] Adicionar itens à lista de presentes de evento
 - [ ] Alterar prioridade de itens na lista de evento
-- [ ] Receber notificações
+- [ ] Receber notificações por email
 - [ ] Fazer amizade
 - [ ] Desfazer amizade
 - [ ] Bloquear amigo
@@ -169,7 +167,6 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Endereços somente podem ser cadastrados via API de CEP;
 * Itens somente podem ser cadastrados via API de produtos;
 * Usuários podem ter no máximo dez eventos ativos;
-* Não podem ter eventos ativos do mesmo tipo de um mesmo usuário;
 * A área interna só será acessível após o *login* de um usuário previamente cadastrado e ativo;
 * Usuários que falharam no *login* cinco vezes seguidas só poderão ter acesso liberado novamente após alteração de senha;
 * O sistema executará somente em navegadores *web* e em sistemas operacionais Android.
