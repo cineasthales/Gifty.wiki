@@ -160,7 +160,8 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Somente usuário anfitrião de evento pode alterá-lo, bem como determinar os convidados;
 * Somente usuário anfitrião de evento pode adicionar itens à lista de presentes deste;
 * Usuário anfitrião de evento não poderá visualizar quantos e quais dos itens da lista foram comprados;
-* Convidados não poderão marcar comparecimento a evento após a data limite estabelecida pelo anfitrião;
+* Convidados não poderão marcar comparecimento a evento após a data limite de confirmação estabelecida pelo anfitrião;
+* Anfitrião não pode estabelecer data limite de confirmação posterior à data de realização do evento;
 * Cada item de uma lista só pode ser marcado como comprado por convidado único;
 * Convidados não poderão visualizar quem comprou os itens da lista de presentes (exceto os que comprou);
 * Convidados não poderão marcar como comprados mais do que o número de itens máximo por usuário determinado pelo anfitrião do evento;
