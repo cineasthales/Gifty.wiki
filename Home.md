@@ -16,7 +16,7 @@ Edécio Fernando Iepsen
 
 ## Motivação / Justificativa
 
-Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, casamentos, formaturas, aniversários, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente, sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SGBD mySQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé, Facebook). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir parte do sistema em um aplicativo Android, comunicando-se com o banco de dados via *webservice*. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
+Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, casamentos, formaturas, aniversários, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente, sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SGBD mySQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir parte do sistema em um aplicativo Android, comunicando-se com o banco de dados via *webservice*. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
 
 # Objetivos
 
@@ -68,8 +68,8 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 
 Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 
-- [ ] Cadastrar usuários
-- [ ] Cadastrar endereços
+- [x] Cadastrar usuários
+- [x] Cadastrar endereços
 - [ ] Cadastrar telefones
 - [ ] Cadastrar eventos
 - [ ] Cadastrar tipos de eventos
@@ -90,17 +90,17 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Atualizar anúncios
 - [ ] Atualizar tipos de ações de usuários
 - [ ] Atualizar tipos de ações em eventos
-- [ ] Excluir usuários
-- [ ] Excluir endereços
-- [ ] Excluir telefones
-- [ ] Excluir eventos
-- [ ] Excluir tipos de eventos
-- [ ] Excluir itens
-- [ ] Excluir tipos de interesses
-- [ ] Excluir empresas
-- [ ] Excluir anúncios
-- [ ] Excluir tipos de ações de usuários
-- [ ] Excluir tipos de ações em eventos
+- [x] Excluir usuários
+- [x] Excluir endereços
+- [x] Excluir telefones
+- [x] Excluir eventos
+- [x] Excluir tipos de eventos
+- [x] Excluir itens
+- [x] Excluir tipos de interesses
+- [x] Excluir empresas
+- [x] Excluir anúncios
+- [x] Excluir tipos de ações de usuários
+- [x] Excluir tipos de ações em eventos
 - [ ] Adicionar itens à lista de presentes de evento
 - [ ] Alterar prioridade de itens na lista de evento
 - [ ] Receber notificações por email
@@ -118,7 +118,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Registrar cliques em anúncios
 - [ ] Registrar log de ações de usuários
 - [ ] Registrar log de ações em eventos
-- [ ] Vincular interesses a usuários
+- [x] Vincular interesses a usuários
 - [ ] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
 - [ ] Organizar amigos por nome
 - [ ] Organizar amigos por data de início da amizade
