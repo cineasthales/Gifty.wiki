@@ -182,7 +182,7 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 
 O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com as necessidades deste sistema. Estão previstas tabelas para usuários, endereços, telefones, tipos de interesses, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
 
-![ER Gifty](http://thalescastro.16mb.com/er4.png)
+![ER Gifty](http://thalescastro.16mb.com/er5.png)
 
 ## Diagrama de Casos de Uso
 
