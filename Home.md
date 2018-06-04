@@ -18,9 +18,15 @@ Edécio Fernando Iepsen
 
 Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, casamentos, formaturas, aniversários, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente, sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
 
+# Referencial Teórico
+
 ## Linguagens e Tecnologias
 
 Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SGBD mySQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir parte do sistema em um aplicativo Android, comunicando-se com o banco de dados via *webservice*.
+
+## Sistemas Similares
+
+_PENDENTE_
 
 # Objetivos
 
@@ -189,3 +195,12 @@ O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com
 O diagrama de casos de uso a seguir destaca os papéis de Administrador de Sistema, Usuário, Anfitrião e Convidado, bem como quais recursos do sistema são destinados a cada um. Importante destacar que Anfitrião e Convidado são herdeiros das funcionalidades de Usuário, dependendo do evento.
 
 ![Casos de Uso Gifty](http://thalescastro.16mb.com/uc1.png)
+
+# Layout do Sistema
+
+_PENDENTE_
+
+# Referências
+
+_PENDENTE_
+
