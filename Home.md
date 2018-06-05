@@ -97,7 +97,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Cadastrar eventos
 - [ ] Cadastrar tipos de eventos
 - [ ] Cadastrar itens
-- [ ] Cadastrar tipos de interesses
+- [x] Cadastrar tipos de interesses
 - [ ] Cadastrar empresas
 - [ ] Cadastrar anúncios
 - [ ] Cadastrar tipos de ações de usuários
@@ -108,7 +108,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Atualizar eventos
 - [ ] Atualizar tipos de eventos
 - [ ] Atualizar itens
-- [ ] Atualizar tipos de interesses
+- [x] Atualizar tipos de interesses
 - [ ] Atualizar empresas
 - [ ] Atualizar anúncios
 - [ ] Atualizar tipos de ações de usuários
