@@ -2,6 +2,8 @@
 
 # Dados Gerais do Projeto
 
+Descrição.
+
 ## Título
 
 Gifty - Sistema de Controle de Listas de Presentes
@@ -20,15 +22,24 @@ Trata-se de um sistema que permitirá que usuários criem e administrem listas d
 
 # Referencial Teórico
 
+Descrição.
+
 ## Linguagens e Tecnologias
 
 Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SGBD mySQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir parte do sistema em um aplicativo Android, comunicando-se com o banco de dados via *webservice*.
 
 ## Sistemas Similares
 
-_PENDENTE_
+* Facebook (eventos)
+* Amazon, Saraiva (listas de desejos)
+* iCasei, Americanas, Ponto Frio (listas de casamento)
+* Steam (lista de desejos com ranking)
+* Mercado Livre (listas de desejos + recomendações por histórico)
+* Filmow, Skoob (recomendações por categorias)
 
 # Objetivos
+
+Descrição.
 
 ## Objetivo Geral
 
@@ -45,8 +56,8 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
 - [ ] Criar e desenvolver as *views* de conteúdos secundários e principais das páginas (Views);
 - [ ] Criar e desenvolver as *controllers* para intermediar *views* e *models* (Controllers);
-- [ ] Criar e desenvolver as rotinas relacionadas às recomendações de itens para listas (Recomendações);
 - [ ] Criar e desenvolver as rotinas relacionadas ao *login* e às restrições de acesso para usuários (Login e Restrições);
+- [ ] Criar e desenvolver as rotinas relacionadas às recomendações de itens para listas (Recomendações);
 - [ ] Criar e desenvolver artigo detalhando o trabalho em TCC II (Artigo);
 - [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
 - [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
@@ -65,8 +76,8 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Relatório             |           | X         | X         |         |         |         |
 | Views                 |           | X         | X         |         |         |         |
 | Controllers           |           | X         | X         |         |         |         |
-| Recomendações         |           |           | X         | X       |         |         |
 | Login e Restrições    |           |           | X         | X       |         |         |
+| Recomendações         |           |           |           | X       |         |         |
 | Artigo                |           |           |           | X       | X       | X       |
 | Gráficos e Relatórios |           |           |           |         | X       |         |
 | Aplicativo Móvel      |           |           |           |         |         | X       |
@@ -74,14 +85,16 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 
 # Levantamento de Requisitos
 
+Descrição.
+
 ## Requisitos Funcionais
 
 Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 
 - [x] Cadastrar usuários
 - [x] Cadastrar endereços
-- [ ] Cadastrar telefones
-- [ ] Cadastrar eventos
+- [x] Cadastrar telefones
+- [x] Cadastrar eventos
 - [ ] Cadastrar tipos de eventos
 - [ ] Cadastrar itens
 - [ ] Cadastrar tipos de interesses
@@ -89,10 +102,10 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Cadastrar anúncios
 - [ ] Cadastrar tipos de ações de usuários
 - [ ] Cadastrar tipos de ações em eventos
-- [ ] Atualizar usuários
-- [ ] Atualizar endereços
-- [ ] Atualizar telefones
-- [ ] Atualizar eventos
+- [x] Atualizar usuários
+- [x] Atualizar endereços
+- [x] Atualizar telefones
+- [x] Atualizar eventos
 - [ ] Atualizar tipos de eventos
 - [ ] Atualizar itens
 - [ ] Atualizar tipos de interesses
@@ -184,6 +197,8 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 
 # Diagramas
 
+Descrição.
+
 ## Diagrama Entidade-Relacionamento
 
 O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com as necessidades deste sistema. Estão previstas tabelas para usuários, endereços, telefones, tipos de interesses, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
@@ -198,9 +213,18 @@ O diagrama de casos de uso a seguir destaca os papéis de Administrador de Siste
 
 # Layout do Sistema
 
-_PENDENTE_
+* Página inicial
+* Página de cadastro do usuário
+* Página de listas (área do usuário)
+* Dashboard usuário
+* Página de usuários (área do admnistrador)
+* Dashboard admin
 
 # Referências
 
-_PENDENTE_
-
+* Livro Fundamentos HTML e CSS
+* Livro Web Design Responsivo
+* Livro Ecommerce com CodeIgniter
+* Livro Javascript prof. Edécio
+* W3Schools
+* Sites das linguagens / apis / frameworks / bibliotecas
