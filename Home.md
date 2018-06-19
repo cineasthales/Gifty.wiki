@@ -31,7 +31,7 @@ Esta porção identifica o referencial teórico para viabilizar o desenvolviment
 
 ## Linguagens e Tecnologias
 
-O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP (para programação _backend_); mySQL (como sistema gerenciador de banco de dados); HTML (para marcação de conteúdo das páginas); CSS (para estilização); Javascript (para programação _frontend_) e Java (para o aplicativo móvel em Android).
+O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP (para programação _back-end_); mySQL (como sistema gerenciador de banco de dados); HTML (para marcação de conteúdo das páginas); CSS (para estilização); Javascript (para programação _front-end_) e Java (para o aplicativo móvel em Android).
 
 Dentre ferramentas adicionais, estarão presentes o _framework_ CodeIgniter (PHP) e a biblioteca jQuery (Javascript). Também serão utilizadas algumas APIs, incluindo a de CEP República Virtual e a de produtos do Buscapé.
 
@@ -39,20 +39,28 @@ Vale destacar que padrões de desenvolvimento serão igualmente observados. Um d
 
 ## Sistemas Similares
 
-* Facebook (eventos)
-* Amazon, Saraiva (listas de desejos)
-* iCasei, Americanas, Ponto Frio (listas de casamento)
-* Steam (lista de desejos com ranking)
-* Mercado Livre (listas de desejos + recomendações por histórico)
-* Filmow, Skoob (recomendações por categorias)
+Em relação à criação de eventos no sistema, algumas particularidades do Facebook serão aproveitadas. Contudo, esta rede social trata esta funcionalidade de maneira genérica, enquanto que o Gifty será focado em ocasiões particulares, em que um usuário poderá receber presentes.
+(IMAGEM DO FACEBOOK DESTACANDO EVENTOS)
+
+Diversos _websites_ de vendas disponibilizam a criação de listas para o usuário ter acesso centralizado aos itens que quer adquirir. Alguns tratam de forma abrangente (como a Amazon, o Mercado Livre e a Livraria Saraiva), outros mais específicos, direcionados a casamentos (por exemplo, iCasei, Americanas e Ponto Frio). O Gifty englobará qualquer evento particular.
+(IMAGEM DO ICASEI)
+
+Haverá a possibilidade de estabelecimento de uma ordem de preferência (_ranking_) entre os itens da lista. A plataforma de jogos digitais Steam possui funcionalidade semelhante a esta.
+(IMAGEM DO STEAM COM LISTA DE DESEJOS)
+
+O Mercado Livre também é um _site_ referência no sentido de que recomenda produtos a partir de buscas, de compras e de visualizações do usuário. Ou seja, o histórico e os cliques de quem visita são registrados, algo que estará presente no Gifty.
+(IMAGEM DA PÁGINA INICIAL DO MERCADO LIVRE)
+
+Redes sociais _mediatracking_, como o Filmow (de cinema e de séries de televisão) e o Skoob (de livros) apresentam recomendações com base nas categorias dos itens. Esta é uma característica a ser igualmente considerada na feitura do sistema de recomendação deste projeto.
+(IMAGEM DO FILMOW MOSTRANDO FILMES RELACIONADOS)
 
 # Objetivos
 
-Descrição.
+Os objetivos estão elencados de maneira a direcionar o desenvolvimento deste trabalho. Estão divididos em geral e em específicos.
 
 ## Objetivo Geral
 
-Desenvolver um *software* que abarque o controle de particularidades de listas de presentes de ocasiões de variados tipos, bem como um relatório e um artigo que detalhem este desenvolvimento.
+Desenvolver um _software_ que abarque o controle de particularidades de listas de presentes de ocasiões de variados tipos, bem como um artigo que detalhe este desenvolvimento.
 
 ## Objetivos Específicos
 
@@ -60,17 +68,18 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 
 - [x] Estruturar proposta de projeto (Proposta);
 - [x] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
-- [x] Criar e desenvolver as *models* para possibilitar busca, cadastro, atualização e exclusão de dados do banco (Models);
-- [ ] Realizar pesquisa para possibilitar o desenvolvimento do trabalho, que abranja revisão teórica, estudo de ferramentas (APIs, *frameworks* e bibliotecas) e busca de sistemas similares (Pesquisa);
-- [ ] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
-- [ ] Criar e desenvolver as *views* de conteúdos secundários e principais das páginas (Views);
-- [ ] Criar e desenvolver as *controllers* para intermediar *views* e *models* (Controllers);
-- [ ] Criar e desenvolver as rotinas relacionadas ao *login* e às restrições de acesso para usuários (Login e Restrições);
+- [x] Criar e desenvolver as _models_ para possibilitar busca, cadastro, atualização e exclusão de dados do banco (Models);
+- [x] Realizar pesquisa para possibilitar o desenvolvimento do trabalho, que abranja revisão teórica, estudo de ferramentas (APIs, _frameworks_ e bibliotecas) e busca de sistemas similares (Pesquisa);
+- [x] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
+- [x] Criar e desenvolver as _views_ de conteúdos secundários e principais das páginas de Administradores de Sistema (Views Admin);
+- [x] Criar e desenvolver as _controllers_ para intermediar _views_ e _models_ (Controllers);
+- [ ] Criar e desenvolver as rotinas relacionadas ao _login_ e às restrições de acesso para usuários (Login e Restrições);
+- [ ] Criar e desenvolver as _views_ de conteúdos secundários e principais das páginas de Usuário (Views Usuário);
 - [ ] Criar e desenvolver as rotinas relacionadas às recomendações de itens para listas (Recomendações);
 - [ ] Criar e desenvolver artigo detalhando o trabalho em TCC II (Artigo);
 - [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
 - [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
-- [ ] Revisar o artigo e toda a implantação do projeto, realizando correções finais em *front-end* e em *back-end* (Revisão).
+- [ ] Revisar o artigo e toda a implantação do projeto, realizando correções finais em _front-end_ e em _back-end_ (Revisão).
 
 # Cronograma
 
@@ -83,10 +92,11 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Models                |           | X         |           |         |         |         |
 | Pesquisa              |           | X         | X         |         |         |         |
 | Relatório             |           | X         | X         |         |         |         |
-| Views                 |           | X         | X         |         |         |         |
+| Views Admin           |           | X         | X         |         |         |         |
 | Controllers           |           | X         | X         |         |         |         |
 | Login e Restrições    |           |           | X         | X       |         |         |
-| Recomendações         |           |           |           | X       |         |         |
+| Views Usuário         |           |           | X         | X       | X       |         |
+| Recomendações         |           |           |           | X       | X       |         |
 | Artigo                |           |           |           | X       | X       | X       |
 | Gráficos e Relatórios |           |           |           |         | X       |         |
 | Aplicativo Móvel      |           |           |           |         |         | X       |
@@ -94,7 +104,7 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 
 # Levantamento de Requisitos
 
-Descrição.
+O levamento de requisitos é a forma de elencar os recursos e as restrições que estarão presentes no sistema.
 
 ## Requisitos Funcionais
 
@@ -104,35 +114,35 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Cadastrar endereços
 - [x] Cadastrar telefones
 - [x] Cadastrar eventos
-- [ ] Cadastrar tipos de eventos
-- [ ] Cadastrar itens
-- [x] Cadastrar tipos de interesses
-- [ ] Cadastrar empresas
-- [ ] Cadastrar anúncios
-- [ ] Cadastrar tipos de ações de usuários
-- [ ] Cadastrar tipos de ações em eventos
+- [x] Cadastrar tipos de eventos
+- [x] Cadastrar itens
+- [x] Cadastrar categorias
+- [x] Cadastrar empresas
+- [x] Cadastrar anúncios
+- [x] Cadastrar tipos de ações de usuários
+- [x] Cadastrar tipos de ações de eventos
 - [x] Atualizar usuários
 - [x] Atualizar endereços
 - [x] Atualizar telefones
 - [x] Atualizar eventos
-- [ ] Atualizar tipos de eventos
-- [ ] Atualizar itens
-- [x] Atualizar tipos de interesses
-- [ ] Atualizar empresas
-- [ ] Atualizar anúncios
-- [ ] Atualizar tipos de ações de usuários
-- [ ] Atualizar tipos de ações em eventos
+- [x] Atualizar tipos de eventos
+- [x] Atualizar itens
+- [x] Atualizar categorias
+- [x] Atualizar empresas
+- [x] Atualizar anúncios
+- [x] Atualizar tipos de ações de usuários
+- [x] Atualizar tipos de ações de eventos
 - [x] Excluir usuários
 - [x] Excluir endereços
 - [x] Excluir telefones
 - [x] Excluir eventos
 - [x] Excluir tipos de eventos
 - [x] Excluir itens
-- [x] Excluir tipos de interesses
+- [x] Excluir categorias
 - [x] Excluir empresas
 - [x] Excluir anúncios
 - [x] Excluir tipos de ações de usuários
-- [x] Excluir tipos de ações em eventos
+- [x] Excluir tipos de ações de eventos
 - [ ] Adicionar itens à lista de presentes de evento
 - [ ] Alterar prioridade de itens na lista de evento
 - [ ] Receber notificações por email
@@ -148,8 +158,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Desmarcar item de lista de evento como comprado
 - [ ] Registrar cliques em empresas
 - [ ] Registrar cliques em anúncios
-- [ ] Registrar log de ações de usuários
-- [ ] Registrar log de ações em eventos
+- [ ] Registrar _log_ de ações de usuários
+- [ ] Registrar _log_ de ações em eventos
 - [x] Vincular interesses a usuários
 - [ ] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
 - [ ] Organizar amigos por nome
@@ -182,7 +192,7 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Somente Administrador de Sistema pode cadastrar e atualizar empresas;
 * Somente Administrador de Sistema pode cadastrar e atualizar anúncios;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de eventos;
-* Somente Administrador de Sistema pode cadastrar e atualizar tipos de interesses;
+* Somente Administrador de Sistema pode cadastrar e atualizar categorias;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de ações de usuários;
 * Somente Administrador de Sistema pode cadastrar e atualizar tipos de ações em eventos;
 * Somente Administrador de Sistema pode atualizar itens;
@@ -200,9 +210,9 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Endereços somente podem ser cadastrados via API de CEP;
 * Itens somente podem ser cadastrados via API de produtos;
 * Usuários podem ter no máximo dez eventos ativos;
-* A área interna só será acessível após o *login* de um usuário previamente cadastrado e ativo;
-* Usuários que falharam no *login* cinco vezes seguidas só poderão ter acesso liberado novamente após alteração de senha;
-* O sistema executará somente em navegadores *web* e em sistemas operacionais Android.
+* A área interna só será acessível após o _login_ de um usuário previamente cadastrado e ativo;
+* Usuários que falharam no _login_ cinco vezes seguidas só poderão ter acesso liberado novamente após alteração de senha;
+* O sistema executará somente em navegadores _web_ e em sistemas operacionais Android.
 
 # Diagramas
 
