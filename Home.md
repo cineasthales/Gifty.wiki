@@ -31,9 +31,9 @@ Esta porção identifica o referencial teórico para viabilizar o desenvolviment
 
 ## Linguagens e Tecnologias
 
-O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP (para programação _back-end_); mySQL (como sistema gerenciador de banco de dados); HTML (para marcação de conteúdo das páginas); CSS (para estilização); Javascript (para programação _front-end_) e Java (para o aplicativo móvel em Android).
+O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP (para programação _back-end_); mySQL (como sistema gerenciador de banco de dados); HTML (para marcação de conteúdo das páginas); CSS (para estilização); JavaScript (para programação _front-end_) e Java (para o aplicativo móvel em Android).
 
-Dentre ferramentas adicionais, estarão presentes o _framework_ CodeIgniter (PHP) e a biblioteca jQuery (Javascript). Também serão utilizadas algumas APIs, incluindo a de CEP República Virtual e a de produtos do Buscapé.
+Dentre ferramentas adicionais, estarão presentes o _framework_ CodeIgniter (PHP) e a biblioteca jQuery (JavaScript). Também serão utilizadas algumas APIs, incluindo a de CEP República Virtual e a de produtos do Buscapé.
 
 Vale destacar que padrões de desenvolvimento serão igualmente observados. Um deles é o _Model-View-Controller_ (MVC), que baseia-se na interdependência entre classes que conectam-se com o banco de dados (_models_), que mostram a saída para o usuários (_views_) e que unem e controlam as demais (_controllers_). Outra observância é o _Web Design_ Responsivo, que objetiva a melhor acessibilidade do sistema, independentemente do dispositivo utilizado para acessá-lo.
 
@@ -237,20 +237,49 @@ O diagrama de casos de uso a seguir destaca os papéis de Administrador de Siste
 
 # Layout do Sistema
 
-*** Página Inicial**
-*** Página de Cadastro do Usuário**
-*** Dashboard Usuário**
-*** Página de Listas do Usuário**
-*** Página de Amigos do Usuário**
-*** Dashboard Administrador de Sistema**
-*** Página de Lista de Usuários (Área do Administrador de Sistema)**
-*** Formulário de Atualização do Usuário (Área do Administrador de Sistema)**
+Nesta parte, serão apresentados protótipos de telas do layout do sistema.
+
+A página inicial deve promover a ideia geral do sistema e trazer links de navegação para as demais páginas informativas e para as redes sociais.
+
+**(IMAGEM DA PÁGINA INICIAL)**
+
+Haverá uma página com o formulário de cadastro do usuário.
+
+**(IMAGEM DO CADASTRO DE USUÁRIO)**
+
+A _dashboard_ do usuário deve ter as notificações, bem como atalhos para criação de evento/lista e para convites recebidos.
+
+**(IMAGEM DA DASHBOARD DO USUÁRIO)**
+
+Os dados de um evento, bem como a lista de presentes deste serão apresentados em página própria.
+
+**(IMAGEM DA PÁGINA DE LISTA DE PRESENTES DE USUÁRIO)**
+
+A _dashboard_ do administrador de sistema conterá os gráficos e relatórios.
+
+**(IMAGEM DA DASHBOARD DO ADMINISTRADOR DE SISTEMA)**
+
+Os tipos de dados do banco serão separados em páginas próprias na área do administrador de sistema.
+
+**(IMAGEM DA PÁGINA DE LISTA DE USUÁRIOS DO ADMINISTRADOR DE SISTEMA)**
+
+O aplicativo móvel apresentará um resumo dos eventos e listas que o usuário tem acesso.
+
+**(IMAGEM DO APLICATIVO MÓVEL)**
 
 # Referências
 
-* Livro Fundamentos HTML e CSS
-* Livro Web Design Responsivo
-* Livro Ecommerce com CodeIgniter
-* Livro Javascript prof. Edécio
-* W3Schools
-* Sites das linguagens / apis / frameworks / bibliotecas
+Android Developers (2018), https://developer.android.com, Junho.
+CodeIgniter Web Framework (2018), https://codeigniter.com, Junho.
+FontAwesome (2018), http://fontawesome.io, Junho.
+Gabardo, A. (2015), _Criando um E-Commerce com CodeIgniter_, Novatec, 1ª edição.
+HTML & CSS - W3C (2018), https://www.w3.org/standards/webdesign/htmlcss, Junho.
+Iepsen, E. (2018), _Lógica de Programação e Algoritmos com JavaScript_, Novatec, 1ª edição.
+JavaScript.com (2018), https://www.javascript.com, Junho.
+JQuery (2018), https://jquery.com, Junho.
+Lecheta, R. (2015), _Google Android_, Novatec, 4ª edição.
+PHP: Hypertext Preprocessor (2018), https://secure.php.net, Junho.
+MySQL (2018), https://www.mysql.com, Junho.
+Silva, M. (2015), _Fundamentos de HTML5 e CCS5_, Novatec, 1ª edição.
+Silva, M. (2014), _Web Design Responsivo_, Novatec, 1ª edição.
+W3Schools Online Web Tutorials (2018), https://www.w3schools.com, Junho.
