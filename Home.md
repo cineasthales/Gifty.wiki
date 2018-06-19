@@ -40,19 +40,24 @@ Vale destacar que padrões de desenvolvimento serão igualmente observados. Um d
 ## Sistemas Similares
 
 Em relação à criação de eventos no sistema, algumas particularidades do Facebook serão aproveitadas. Contudo, esta rede social trata esta funcionalidade de maneira genérica, enquanto que o Gifty será focado em ocasiões particulares, em que um usuário poderá receber presentes.
-(IMAGEM DO FACEBOOK DESTACANDO EVENTOS)
+
+**(IMAGEM DO FACEBOOK DESTACANDO EVENTOS)**
 
 Diversos _websites_ de vendas disponibilizam a criação de listas para o usuário ter acesso centralizado aos itens que quer adquirir. Alguns tratam de forma abrangente (como a Amazon, o Mercado Livre e a Livraria Saraiva), outros mais específicos, direcionados a casamentos (por exemplo, iCasei, Americanas e Ponto Frio). O Gifty englobará qualquer evento particular.
-(IMAGEM DO ICASEI)
+
+**(IMAGEM DO ICASEI)**
 
 Haverá a possibilidade de estabelecimento de uma ordem de preferência (_ranking_) entre os itens da lista. A plataforma de jogos digitais Steam possui funcionalidade semelhante a esta.
-(IMAGEM DO STEAM COM LISTA DE DESEJOS)
+
+**(IMAGEM DO STEAM COM LISTA DE DESEJOS)**
 
 O Mercado Livre também é um _site_ referência no sentido de que recomenda produtos a partir de buscas, de compras e de visualizações do usuário. Ou seja, o histórico e os cliques de quem visita são registrados, algo que estará presente no Gifty.
-(IMAGEM DA PÁGINA INICIAL DO MERCADO LIVRE)
+
+**(IMAGEM DA PÁGINA INICIAL DO MERCADO LIVRE)**
 
 Redes sociais _mediatracking_, como o Filmow (de cinema e de séries de televisão) e o Skoob (de livros) apresentam recomendações com base nas categorias dos itens. Esta é uma característica a ser igualmente considerada na feitura do sistema de recomendação deste projeto.
-(IMAGEM DO FILMOW MOSTRANDO FILMES RELACIONADOS)
+
+**(IMAGEM DO FILMOW MOSTRANDO FILMES RELACIONADOS)**
 
 # Objetivos
 
@@ -216,28 +221,30 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 
 # Diagramas
 
-Descrição.
+Os diagramas permitem uma visualização detalhada de alguns aspectos deste projeto. Aqui estão apresentados o de entidade-relacionamento e o de casos de uso.
 
 ## Diagrama Entidade-Relacionamento
 
-O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com as necessidades deste sistema. Estão previstas tabelas para usuários, endereços, telefones, tipos de interesses, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
+O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com as necessidades deste sistema. Serão implementadas tabelas para usuários, endereços, telefones, categorias, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
 
 ![ER Gifty](http://thalescastro.16mb.com/er7.png)
 
 ## Diagrama de Casos de Uso
 
-O diagrama de casos de uso a seguir destaca os papéis de Administrador de Sistema, Usuário, Anfitrião e Convidado, bem como quais recursos do sistema são destinados a cada um. Importante destacar que Anfitrião e Convidado são herdeiros das funcionalidades de Usuário, dependendo do evento.
+O diagrama de casos de uso a seguir destaca os papéis de Administrador de Sistema, Usuário, Anfitrião e Convidado, bem como quais recursos são destinados a cada um. Importante destacar que Anfitrião e Convidado são herdeiros das funcionalidades de Usuário, dependendo do evento.
 
 ![Casos de Uso Gifty](http://thalescastro.16mb.com/uc1.png)
 
 # Layout do Sistema
 
-* Página inicial
-* Página de cadastro do usuário
-* Página de listas (área do usuário)
-* Dashboard usuário
-* Página de usuários (área do admnistrador)
-* Dashboard admin
+*** Página Inicial**
+*** Página de Cadastro do Usuário**
+*** Dashboard Usuário**
+*** Página de Listas do Usuário**
+*** Página de Amigos do Usuário**
+*** Dashboard Administrador de Sistema**
+*** Página de Lista de Usuários (Área do Administrador de Sistema)**
+*** Formulário de Atualização do Usuário (Área do Administrador de Sistema)**
 
 # Referências
 
