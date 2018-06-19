@@ -1,8 +1,8 @@
 ![Logo Senac](https://sisdia.abmes.org.br/images/logo/5000_Logo.jpg)
 
-# Dados Gerais do Projeto
+# Dados Gerais
 
-Descrição.
+Projeto de Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas, sob a licença MIT. Integrado à disciplina de código 1110205 da graduação em Ciência da Computação da Universidade Federal de Pelotas.
 
 ## Título
 
@@ -17,8 +17,11 @@ Thales Cézar Castro
 Edécio Fernando Iepsen
 
 ## Motivação / Justificativa
+A criação de listas de presentes é uma atividade comum para certos tipos de eventos particulares, como casamentos e formaturas. A grande vantagem desta prática é unir o útil ao agradável: o anfitrião ganhará produtos que realmente deseja e o convidado será guiado a escolher algum(ns) dos itens que estarão elencados em tal documento. Portanto, é uma forma de evitar repetições, incompatibilidades e constrangimentos.
 
-Trata-se de um sistema que permitirá que usuários criem e administrem listas de presentes para diferentes ocasiões (por exemplo, casamentos, formaturas, aniversários, natais, entre outras). Isto guiará os convidados de tais eventos a escolherem os presentes corretamente, sem risco de repetição, mas sem que o criador da lista saiba o que efetivamente ganhará. Será desenvolvido como Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas. O tipo de licença é MIT.
+Contudo, existem limitações em tal prática, pois com frequência as listas de presentes estão vinculadas a uma loja, a uma rede ou a um _site_ específicos. Isto limita a liberdade dos convidados em pesquisarem preços melhores, já que é necessária a marcação daquilo que já foi comprado. Somando-se a isso, quando a lista encontra-se exclusivamente em um estabelecimento físico, o deslocamento até o local apenas para fazer a seleção do produto pode ser um transtorno.
+
+O Gifty tem a proposta de ser um sistema que permitirá que usuários criem e administrem listas de presentes para diversos tipos de ocasiões particulares, incluindo as supracitadas, aniversários e datas comemorativas, por exemplo. Desta forma, manter-se-á o objetivo desta espécie de documento (definir o que o convidado pode dar, sem risco de errar ou de entregar algo repetido), mas em um _site_ em que é possível descrever o evento a ser organizado, elencar os itens por uma ordem de preferência e convidar amigos a acessarem tais dados, podendo marcar diretamente aquilo que comprarem. Isto tudo de uma maneira que o anfitrião não saiba o que efetivamente ganhará.
 
 # Referencial Teórico
 
