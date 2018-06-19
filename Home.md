@@ -21,17 +21,21 @@ A criação de listas de presentes é uma atividade comum para certos tipos de e
 
 Contudo, existem limitações em tal prática, pois com frequência as listas de presentes estão vinculadas a uma loja, a uma rede ou a um _site_ específicos. Isto limita a liberdade dos convidados em pesquisarem preços melhores, já que é necessária a marcação daquilo que já foi comprado. Somando-se a isso, quando a lista encontra-se exclusivamente em um estabelecimento físico, o deslocamento até o local apenas para fazer a seleção do produto pode ser um transtorno.
 
-O Gifty tem a proposta de ser um sistema que permitirá que usuários criem e administrem listas de presentes para diversos tipos de ocasiões particulares, incluindo as supracitadas, aniversários e datas comemorativas, por exemplo. Desta forma, manter-se-á o objetivo desta espécie de documento, que é o de definir o que o convidado pode entregar, sem risco de errar ou de dar algo repetido. Contudo, haverá a facilidade de isto se realizar remotamente, em um conjunto de _site_ e aplicativo em que será possível descrever o evento a ser organizado, elencar os itens por uma ordem de preferência e convidar amigos a acessarem tais dados, podendo estes marcarem diretamente aquilo que comprarem. Isto tudo de uma maneira que o anfitrião não saiba o que efetivamente ganhará até o momento da entrega.
+O Gifty tem a proposta de ser um sistema que permitirá que usuários criem e administrem listas de presentes para diversos tipos de ocasiões particulares, incluindo as supracitadas, aniversários e datas comemorativas, por exemplo. Desta forma, manter-se-á o objetivo desta espécie de documento, que é o de definir o que o convidado pode entregar, sem risco de errar ou de dar algo repetido. Contudo, haverá a facilidade de isto se realizar remotamente, sendo igualmente possível descrever o evento a ser organizado, elencar os itens por uma ordem de preferência e convidar amigos a acessarem tais dados, podendo estes marcarem diretamente aquilo que comprarem. Isto tudo de uma maneira que o anfitrião não saiba o que efetivamente ganhará até o momento da entrega.
 
-Também é preciso salientar que o Gifty visa facilitar a construção das listas de presentes, utilizando uma API de produtos para busca e para inserção. Além disso, contará com um sistema de recomendação baseado em interesses marcados e nas atividades realizadas pelo usuário. Por fim, para viabilizar a manutenção do sistema, serão implantadas áreas para apresentação de anúncios de empresas parceiras.
+Também é preciso salientar que o Gifty visa facilitar a construção das listas de presentes, utilizando uma _Application Programming Interface_ (API) para busca de produtos. Além disso, contará com um sistema de recomendação baseado em interesses marcados e nas atividades realizadas pelo usuário. Por fim, para viabilizar a manutenção do sistema, serão implantadas áreas para apresentação de anúncios de empresas parceiras.
 
 # Referencial Teórico
 
-Descrição.
+Esta porção identifica o referencial teórico para viabilizar o desenvolvimento deste projeto. Entre os tópicos a serem abordados, estão as linguagens e as tecnologias, bem como os sistemas similares.
 
 ## Linguagens e Tecnologias
 
-Para concretizar esta iniciativa, far-se-á uso de linguagens voltadas à *web* (PHP, SGBD mySQL, HTML, CSS, Javascript) e de bibliotecas e de *frameworks* (CodeIgniter, jQuery), bem como de APIs (CEP República Virtual, Buscapé). Além disso, padrões como MVC e *Web Design* Responsivo serão observados e pretende-se construir parte do sistema em um aplicativo Android, comunicando-se com o banco de dados via *webservice*.
+O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP (para programação _backend_); mySQL (como sistema gerenciador de banco de dados); HTML (para marcação de conteúdo das páginas); CSS (para estilização); Javascript (para programação _frontend_) e Java (para o aplicativo móvel em Android).
+
+Dentre ferramentas adicionais, estarão presentes o _framework_ CodeIgniter (PHP) e a biblioteca jQuery (Javascript). Também serão utilizadas algumas APIs, incluindo a de CEP República Virtual e a de produtos do Buscapé.
+
+Vale destacar que padrões de desenvolvimento serão igualmente observados. Um deles é o _Model-View-Controller_ (MVC), que baseia-se na interdependência entre classes que conectam-se com o banco de dados (_models_), que mostram a saída para o usuários (_views_) e que unem e controlam as demais (_controllers_). Outra observância é o _Web Design_ Responsivo, que objetiva a melhor acessibilidade do sistema, independentemente do dispositivo utilizado para acessá-lo.
 
 ## Sistemas Similares
 
