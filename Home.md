@@ -269,17 +269,17 @@ O aplicativo móvel apresentará um resumo dos eventos e listas que o usuário t
 
 # Referências
 
-Android Developers (2018), https://developer.android.com, Junho.
-CodeIgniter Web Framework (2018), https://codeigniter.com, Junho.
-FontAwesome (2018), http://fontawesome.io, Junho.
-Gabardo, A. (2015), _Criando um E-Commerce com CodeIgniter_, Novatec, 1ª edição.
-HTML & CSS - W3C (2018), https://www.w3.org/standards/webdesign/htmlcss, Junho.
-Iepsen, E. (2018), _Lógica de Programação e Algoritmos com JavaScript_, Novatec, 1ª edição.
-JavaScript.com (2018), https://www.javascript.com, Junho.
-JQuery (2018), https://jquery.com, Junho.
-Lecheta, R. (2015), _Google Android_, Novatec, 4ª edição.
-PHP: Hypertext Preprocessor (2018), https://secure.php.net, Junho.
-MySQL (2018), https://www.mysql.com, Junho.
-Silva, M. (2015), _Fundamentos de HTML5 e CCS5_, Novatec, 1ª edição.
-Silva, M. (2014), _Web Design Responsivo_, Novatec, 1ª edição.
-W3Schools Online Web Tutorials (2018), https://www.w3schools.com, Junho.
+* Android Developers (2018), https://developer.android.com, Junho.
+* CodeIgniter Web Framework (2018), https://codeigniter.com, Junho.
+* FontAwesome (2018), http://fontawesome.io, Junho.
+* Gabardo, A. (2015), _Criando um E-Commerce com CodeIgniter_, Novatec, 1ª edição.
+* HTML & CSS - W3C (2018), https://www.w3.org/standards/webdesign/htmlcss, Junho.
+* Iepsen, E. (2018), _Lógica de Programação e Algoritmos com JavaScript_, Novatec, 1ª edição.
+* JavaScript.com (2018), https://www.javascript.com, Junho.
+* JQuery (2018), https://jquery.com, Junho.
+* Lecheta, R. (2015), _Google Android_, Novatec, 4ª edição.
+* PHP: Hypertext Preprocessor (2018), https://secure.php.net, Junho.
+* MySQL (2018), https://www.mysql.com, Junho.
+* Silva, M. (2015), _Fundamentos de HTML5 e CCS5_, Novatec, 1ª edição.
+* Silva, M. (2014), _Web Design Responsivo_, Novatec, 1ª edição.
+* W3Schools Online Web Tutorials (2018), https://www.w3schools.com, Junho.
