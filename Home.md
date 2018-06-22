@@ -1,12 +1,8 @@
 ![Logo Senac](https://sisdia.abmes.org.br/images/logo/5000_Logo.jpg)
 
-# Dados Gerais
+# Gifty - Sistema de Controle de Listas de Presentes
 
-Projeto de Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas, sob a licença MIT. Integrado à disciplina de código 1110205 da graduação em Ciência da Computação da Universidade Federal de Pelotas.
-
-## Título
-
-Gifty - Sistema de Controle de Listas de Presentes
+Projeto de Trabalho de Conclusão de Curso na graduação em Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAC Pelotas, sob a licença MIT.
 
 ## Aluno
 
@@ -23,6 +19,8 @@ Contudo, existem limitações em tal prática, pois com frequência as listas de
 
 O Gifty tem a proposta de ser um sistema que permitirá que usuários criem e administrem listas de presentes para diversos tipos de ocasiões particulares, incluindo as supracitadas, aniversários e datas comemorativas, por exemplo. Desta forma, manter-se-á o objetivo desta espécie de documento, que é o de definir o que o convidado pode entregar, sem risco de errar ou de dar algo repetido. Contudo, haverá a facilidade de isto se realizar remotamente, sendo igualmente possível descrever o evento a ser organizado, elencar os itens por uma ordem de preferência e convidar amigos a acessarem tais dados, podendo estes marcarem diretamente aquilo que comprarem. Isto tudo de uma maneira que o anfitrião não saiba o que efetivamente ganhará até o momento da entrega.
 
+**DESENVOLVER MELHOR E FALAR DA PARTE MOBILE**
+
 Também é preciso salientar que o Gifty visa facilitar a construção das listas de presentes, utilizando uma _Application Programming Interface_ (API) para busca de produtos. Além disso, contará com um sistema de recomendação baseado em interesses marcados e nas atividades realizadas pelo usuário. Por fim, para viabilizar a manutenção do sistema, serão implantadas áreas para apresentação de anúncios de empresas parceiras.
 
 # Referencial Teórico
@@ -31,13 +29,19 @@ Esta porção identifica o referencial teórico para viabilizar o desenvolviment
 
 ## Linguagens e Tecnologias
 
-O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP (para programação _back-end_); mySQL (como sistema gerenciador de banco de dados); HTML (para marcação de conteúdo das páginas); CSS (para estilização); JavaScript (para programação _front-end_) e Java (para o aplicativo móvel em Android).
+O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP para programação _back-end_ (PHP: Hypertext Preprocessor, 2018); mySQL como sistema gerenciador de banco de dados (MySQL, 2018); HTML para marcação de conteúdo das páginas, bem como CSS para estilização (HTML & CSS - W3C, 2018); JavaScript para programação _front-end_ (JavaScript.com, 2018) e Java para o aplicativo móvel em Android (Android Developers, 2018).
 
-Dentre ferramentas adicionais, estarão presentes o _framework_ CodeIgniter (PHP) e a biblioteca jQuery (JavaScript). Também serão utilizadas algumas APIs, incluindo a de CEP República Virtual e a de produtos do Buscapé.
+**DESENVOLVER MELHOR, EXPLICAR O MOTIVO DESSAS FERRAMENTAS**
+
+Dentre ferramentas adicionais, estarão presentes o _framework_ CodeIgniter (PHP) e a biblioteca jQuery (JavaScript). Também serão utilizadas algumas APIs, incluindo a de CEP República Virtual e a de produtos do Mercado Livre.
+
+**DESENVOLVER MELHOR CITANDO AUTORES**
 
 Vale destacar que padrões de desenvolvimento serão igualmente observados. Um deles é o _Model-View-Controller_ (MVC), que baseia-se na interdependência entre classes que conectam-se com o banco de dados (_models_), que mostram a saída para o usuários (_views_) e que unem e controlam as demais (_controllers_). Outra observância é o _Web Design_ Responsivo, que objetiva a melhor acessibilidade do sistema, independentemente do dispositivo utilizado para acessá-lo.
 
 ## Sistemas Similares
+
+**FAZER UMA INTRODUÇÃO DESTA PARTE**
 
 Em relação à criação de eventos no sistema, algumas particularidades do Facebook serão aproveitadas. Contudo, esta rede social trata esta funcionalidade de maneira genérica, enquanto que o Gifty será focado em ocasiões particulares, em que um usuário poderá receber presentes.
 
@@ -65,7 +69,7 @@ Os objetivos estão elencados de maneira a direcionar o desenvolvimento deste tr
 
 ## Objetivo Geral
 
-Desenvolver um _software_ que abarque o controle de particularidades de listas de presentes de ocasiões de variados tipos, bem como um artigo que detalhe este desenvolvimento.
+Desenvolver um sistema _web_ com módulo _mobile_ para o controle de listas de presentes para eventos particulares de diversos tipos, baseando-se nos padrões _MVC_ e _Web Design Responsivo_, com um sistema de recomendação e uma API que visem facilitar a inclusão de produtos, bem como com gráficos e relatórios a serem direcionados a empresas anunciantes.
 
 ## Objetivos Específicos
 
@@ -75,16 +79,14 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [x] Estruturar banco de dados de acordo com as necessidades do sistema (Banco de Dados);
 - [x] Criar e desenvolver as _models_ para possibilitar busca, cadastro, atualização e exclusão de dados do banco (Models);
 - [x] Realizar pesquisa para possibilitar o desenvolvimento do trabalho, que abranja revisão teórica, estudo de ferramentas (APIs, _frameworks_ e bibliotecas) e busca de sistemas similares (Pesquisa);
-- [x] Criar e desenvolver relatório detalhando progresso do trabalho em TCC I (Relatório);
 - [x] Criar e desenvolver as _views_ de conteúdos secundários e principais das páginas de Administradores de Sistema (Views Admin);
 - [x] Criar e desenvolver as _controllers_ para intermediar _views_ e _models_ (Controllers);
 - [ ] Criar e desenvolver as rotinas relacionadas ao _login_ e às restrições de acesso para usuários (Login e Restrições);
 - [ ] Criar e desenvolver as _views_ de conteúdos secundários e principais das páginas de Usuário (Views Usuário);
 - [ ] Criar e desenvolver as rotinas relacionadas às recomendações de itens para listas (Recomendações);
-- [ ] Criar e desenvolver artigo detalhando o trabalho em TCC II (Artigo);
 - [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
 - [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
-- [ ] Revisar o artigo e toda a implantação do projeto, realizando correções finais em _front-end_ e em _back-end_ (Revisão).
+- [ ] Revisar toda a implantação do projeto, realizando correções finais em _front-end_ e em _back-end_ (Revisão).
 
 # Cronograma
 
@@ -126,28 +128,6 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Cadastrar anúncios
 - [x] Cadastrar tipos de ações de usuários
 - [x] Cadastrar tipos de ações de eventos
-- [x] Atualizar usuários
-- [x] Atualizar endereços
-- [x] Atualizar telefones
-- [x] Atualizar eventos
-- [x] Atualizar tipos de eventos
-- [x] Atualizar itens
-- [x] Atualizar categorias
-- [x] Atualizar empresas
-- [x] Atualizar anúncios
-- [x] Atualizar tipos de ações de usuários
-- [x] Atualizar tipos de ações de eventos
-- [x] Excluir usuários
-- [x] Excluir endereços
-- [x] Excluir telefones
-- [x] Excluir eventos
-- [x] Excluir tipos de eventos
-- [x] Excluir itens
-- [x] Excluir categorias
-- [x] Excluir empresas
-- [x] Excluir anúncios
-- [x] Excluir tipos de ações de usuários
-- [x] Excluir tipos de ações de eventos
 - [ ] Adicionar itens à lista de presentes de evento
 - [ ] Alterar prioridade de itens na lista de evento
 - [ ] Receber notificações por email
@@ -161,10 +141,10 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Desmarcar comparecimento a evento
 - [ ] Marcar item de lista de evento como comprado
 - [ ] Desmarcar item de lista de evento como comprado
-- [ ] Registrar cliques em empresas
-- [ ] Registrar cliques em anúncios
-- [ ] Registrar _log_ de ações de usuários
-- [ ] Registrar _log_ de ações em eventos
+- [x] Registrar cliques em empresas
+- [x] Registrar cliques em anúncios
+- [x] Registrar _log_ de ações de usuários
+- [x] Registrar _log_ de ações em eventos
 - [x] Vincular interesses a usuários
 - [ ] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
 - [ ] Organizar amigos por nome
@@ -225,7 +205,7 @@ Os diagramas permitem uma visualização detalhada de alguns aspectos deste proj
 
 ## Diagrama Entidade-Relacionamento
 
-O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com as necessidades deste sistema. Serão implementadas tabelas para usuários, endereços, telefones, categorias, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
+O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com as necessidades deste sistema. Serão implementadas tabelas para usuários, endereços, telefones, categorias, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convites e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
 
 ![ER Gifty](http://thalescastro.16mb.com/er7.png)
 
