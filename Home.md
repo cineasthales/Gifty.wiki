@@ -19,9 +19,13 @@ Contudo, existem limitações em tal prática, pois com frequência as listas de
 
 O Gifty tem a proposta de ser um sistema que permitirá que usuários criem e administrem listas de presentes para diversos tipos de ocasiões particulares, incluindo as supracitadas, aniversários e datas comemorativas, por exemplo. Desta forma, manter-se-á o objetivo desta espécie de documento, que é o de definir o que o convidado pode entregar, sem risco de errar ou de dar algo repetido. Contudo, haverá a facilidade de isto se realizar remotamente, sendo igualmente possível descrever o evento a ser organizado, elencar os itens por uma ordem de preferência e convidar amigos a acessarem tais dados, podendo estes marcarem diretamente aquilo que comprarem. Isto tudo de uma maneira que o anfitrião não saiba o que efetivamente ganhará até o momento da entrega.
 
-**DESENVOLVER MELHOR E FALAR DA PARTE MOBILE**
+Também é preciso salientar que o Gifty não se limitará a ser um sistema que possui a funcionalidade de administração de listas de presentes, como também objetiva facilitar para que o usuário as construa de maneira mais prática. Um dos recursos a ser implantados com este fim é uma _Application Programming Interface_ (API) para resgatar dados de produtos. Desta forma, o usuário não precisa se preocupar em definir os detalhes dos itens que deseja: basta uma busca e uma adição na lista para que o cadastro no sistema seja realizado.
 
-Também é preciso salientar que o Gifty visa facilitar a construção das listas de presentes, utilizando uma _Application Programming Interface_ (API) para busca de produtos. Além disso, contará com um sistema de recomendação baseado em interesses marcados e nas atividades realizadas pelo usuário. Por fim, para viabilizar a manutenção do sistema, serão implantadas áreas para apresentação de anúncios de empresas parceiras.
+Outra funcionalidade que será inserida visando a facilidade da construção das listas de presentes é um sistema de recomendação. O motivo de sua implantação é o de ser um objeto de estudo que se desenvolveu a partir dos anos 1990, mas que começou a tomar o formato atual, mais personalizado, a partir dos anos 2000 (Adomavicius e Tuzhilin, 2005) e é uma ferramenta amplamente utilizada em diversas plataformas (Netflix, Spotify, Amazon, Facebook, etc.). O Gifty estruturará na categoria de sugestões baseadas em conteúdo que, segundo os autores, o usuário visualizará itens similares aos que preferiu no passado. Isto significa que dados específicos serão armazenados com esta finalidade (interesses marcados, histórico de listas e cliques em anúncios, neste caso).
+
+Um aspecto a ser igualmente destacado é que o Gifty terá um módulo de desenvolvimento em Android. A razão para isto é que cada vez mais pessoas estão utilizando _smartphones_ e _tablets_, com mais de 3 bilhões de usuários no mundo (Lecheta, 2015). Somando-se a isto, o autor destaca que este é o sistema operacional móvel mais usado no mundo, que diversos fabricantes o adotaram como padrão e contribuem para o seu crescimento. A presença de um aplicativo mobile do Gifty, portanto, também será um facilitador para o usuário consultar certos dados.
+
+Por fim, é preciso apresentar de que forma pretende-se manter o sistema financeiramente. Por ter características que assemelharão o Gifty a uma rede social, não é conveniente a cobrança de pagamento ou de mensalidade por parte do usuário. Portanto, a solução encontrada é por meio de anúncios de empresas parceiras, as quais terão acesso a gráficos e a relatórios gerados a partir das atividades dos usuários, para embasar a decisão de implantarem ou manterem a publicidade.
 
 # Referencial Teórico
 
@@ -31,11 +35,15 @@ Esta porção identifica o referencial teórico para viabilizar o desenvolviment
 
 O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP para programação _back-end_ (PHP: Hypertext Preprocessor, 2018); mySQL como sistema gerenciador de banco de dados (MySQL, 2018); HTML para marcação de conteúdo das páginas, bem como CSS para estilização (HTML & CSS - W3C, 2018); JavaScript para programação _front-end_ (JavaScript.com, 2018) e Java para o aplicativo móvel em Android (Android Developers, 2018).
 
-**DESENVOLVER MELHOR, EXPLICAR O MOTIVO DESSAS FERRAMENTAS**
+Dentre as ferramentas adicionais, o Gifty será estruturado a partir do _framework_ CodeIgniter (CodeIgniter Web Framework, 2018).
+jQuery
+FontAwesome
+CEP República Virtual
+API Mercado Livre
 
-Dentre ferramentas adicionais, estarão presentes o _framework_ CodeIgniter (PHP) e a biblioteca jQuery (JavaScript). Também serão utilizadas algumas APIs, incluindo a de CEP República Virtual e a de produtos do Mercado Livre.
 
-**DESENVOLVER MELHOR CITANDO AUTORES**
+ e a biblioteca jQuery (JavaScript). Também serão utilizadas algumas APIs, incluindo a de CEP República Virtual e a de produtos do Mercado Livre.
+
 
 Vale destacar que padrões de desenvolvimento serão igualmente observados. Um deles é o _Model-View-Controller_ (MVC), que baseia-se na interdependência entre classes que conectam-se com o banco de dados (_models_), que mostram a saída para o usuários (_views_) e que unem e controlam as demais (_controllers_). Outra observância é o _Web Design_ Responsivo, que objetiva a melhor acessibilidade do sistema, independentemente do dispositivo utilizado para acessá-lo.
 
@@ -263,4 +271,3 @@ O aplicativo móvel apresentará um resumo dos eventos e listas que o usuário t
 * MySQL (2018), https://www.mysql.com, Junho.
 * Silva, M. (2015), _Fundamentos de HTML5 e CCS5_, Novatec, 1ª edição.
 * Silva, M. (2014), _Web Design Responsivo_, Novatec, 1ª edição.
-* W3Schools Online Web Tutorials (2018), https://www.w3schools.com, Junho.
