@@ -33,19 +33,11 @@ Esta porção identifica o referencial teórico para viabilizar o desenvolviment
 
 ## Linguagens e Tecnologias
 
-O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP para programação _back-end_ (PHP: Hypertext Preprocessor, 2018); mySQL como sistema gerenciador de banco de dados (MySQL, 2018); HTML para marcação de conteúdo das páginas, bem como CSS para estilização (HTML & CSS - W3C, 2018); JavaScript para programação _front-end_ (JavaScript.com, 2018) e Java para o aplicativo móvel em Android (Android Developers, 2018).
+O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP para programação voltada ao servidor (PHP: Hypertext Preprocessor, 2018); mySQL como sistema gerenciador de banco de dados (MySQL, 2018); HTML para marcação de conteúdo das páginas, bem como CSS para estilização (HTML & CSS - W3C, 2018; Silva, 2015); JavaScript para programação _front-end_ (JavaScript.com, 2018), definindo o comportamento dos elementos do _site_ (Iepsen, 2018) e Java para o aplicativo móvel em Android (Android Developers, 2018).
 
-Dentre as ferramentas adicionais, o Gifty será estruturado a partir do _framework_ CodeIgniter (CodeIgniter Web Framework, 2018).
-jQuery
-FontAwesome
-CEP República Virtual
-API Mercado Livre
+Dentre as ferramentas adicionais, o Gifty será estruturado a partir do _framework_ CodeIgniter (CodeIgniter Web Framework, 2018). Além disso, duas bibliotecas serão usadas: jQuery, visando a facilidade de algumas rotinas em JavaScript (JQuery, 2018) e FontAwesome, que conta com uma grande quantidade de ícones personalizáveis (FontAwesome, 2018). As APIs CEP República Virtual e Mercado Livre visam a agilidade e a consistência no cadastramento de endereços e de produtos, respectivamente.
 
-
- e a biblioteca jQuery (JavaScript). Também serão utilizadas algumas APIs, incluindo a de CEP República Virtual e a de produtos do Mercado Livre.
-
-
-Vale destacar que padrões de desenvolvimento serão igualmente observados. Um deles é o _Model-View-Controller_ (MVC), que baseia-se na interdependência entre classes que conectam-se com o banco de dados (_models_), que mostram a saída para o usuários (_views_) e que unem e controlam as demais (_controllers_). Outra observância é o _Web Design_ Responsivo, que objetiva a melhor acessibilidade do sistema, independentemente do dispositivo utilizado para acessá-lo.
+Vale destacar que padrões de desenvolvimento serão igualmente observados. Um deles é o _Model-View-Controller_ (MVC), que separa o projeto em três camadas distintas: modelagem de objetos (_Models_), apresentação (_Views_) e controle de fluxo / carregamento de recursos (_Controllers_), conforme Gabardo (2015), tornando a estrutura de classes mais organizada. Outra observância é o _Web Design_ Responsivo, que é o design capaz de "responder" às características do dispositivo ao qual é servido, com a finalidade de se acomodar melhor à área em que acessado, segundo Silva (2014).
 
 ## Sistemas Similares
 
