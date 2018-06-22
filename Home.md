@@ -249,6 +249,7 @@ O aplicativo móvel apresentará um resumo dos eventos e listas que o usuário t
 
 # Referências
 
+* Adomavicius, G. e Tuzhilin, A. (2005), _Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions_, http://pages.stern.nyu.edu/~atuzhili/pdf/TKDE-Paper-as-Printed.pdf, Junho.
 * Android Developers (2018), https://developer.android.com, Junho.
 * CodeIgniter Web Framework (2018), https://codeigniter.com, Junho.
 * FontAwesome (2018), http://fontawesome.io, Junho.
