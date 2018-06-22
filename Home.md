@@ -69,7 +69,7 @@ Os objetivos estão elencados de maneira a direcionar o desenvolvimento deste tr
 
 ## Objetivo Geral
 
-Desenvolver um sistema _web_ com módulo _mobile_ para o controle de listas de presentes para eventos particulares de diversos tipos, baseando-se nos padrões _MVC_ e _Web Design Responsivo_, com um sistema de recomendação e uma API que visem facilitar a inclusão de produtos, bem como com gráficos e relatórios a serem direcionados a empresas anunciantes.
+Desenvolver um sistema _web_ com módulo _mobile_ para o controle de listas de presentes para eventos particulares de diversos tipos, baseando-se nos padrões _MVC_ e _Web Design Responsivo_, com um sistema de recomendação e uma API que visem facilitar a inclusão de produtos, bem como com gráficos e com relatórios a serem direcionados a empresas anunciantes.
 
 ## Objetivos Específicos
 
