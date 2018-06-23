@@ -45,23 +45,23 @@ De forma a comparar e destacar os diferenciais do Gifty, foi feito um levantamen
 
 Em relação à criação de eventos no sistema, algumas particularidades do Facebook serão aproveitadas. Contudo, esta rede social trata esta funcionalidade de maneira genérica, enquanto que o Gifty será focado em ocasiões particulares, em que um usuário poderá receber presentes.
 
-**(IMAGEM DO FACEBOOK DESTACANDO EVENTOS)**
+![Facebook](http://thalescastro.16mb.com/facebook.png)
 
 Diversos _websites_ de vendas disponibilizam a criação de listas para o usuário ter acesso centralizado aos itens que quer adquirir. Alguns tratam de forma abrangente (como a Amazon, o Mercado Livre e a Livraria Saraiva), outros mais específicos, direcionados a casamentos (por exemplo, iCasei, Americanas e Ponto Frio). O Gifty englobará qualquer evento particular.
 
-**(IMAGEM DO ICASEI)**
+![iCasei](http://thalescastro.16mb.com/icasei.png)
 
 Haverá a possibilidade de estabelecimento de uma ordem de preferência (_ranking_) entre os itens da lista. A plataforma de jogos digitais Steam possui funcionalidade semelhante a esta.
 
-**(IMAGEM DO STEAM COM LISTA DE DESEJOS)**
+![Steam](http://thalescastro.16mb.com/steam.png)
 
 O Mercado Livre também é um _site_ referência no sentido de que recomenda produtos a partir de buscas, de compras e de visualizações do usuário. Ou seja, o histórico e os cliques de quem visita são registrados, algo que estará presente no Gifty.
 
-**(IMAGEM DA PÁGINA INICIAL DO MERCADO LIVRE)**
+![Mercado Livre](http://thalescastro.16mb.com/ml.png)
 
 Redes sociais _mediatracking_, como o Filmow (de cinema e de séries de televisão) e o Skoob (de livros) apresentam recomendações com base nas categorias dos itens. Esta é uma característica a ser igualmente considerada na feitura do sistema de recomendação deste projeto.
 
-**(IMAGEM DO FILMOW MOSTRANDO FILMES RELACIONADOS)**
+![Filmow](http://thalescastro.16mb.com/filmow.png)
 
 # Objetivos
 
