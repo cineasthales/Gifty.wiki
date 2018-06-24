@@ -41,7 +41,7 @@ Vale destacar que alguns padrões de desenvolvimento serão aplicados. Um deles 
 
 ## Sistemas Similares
 
-De forma a comparar e destacar os diferenciais do Gifty, foi feito um levantamento de sistemas similares, sejam no geral, sejam em funcionalidades específicas.
+De forma a comparar e a destacar os diferenciais do Gifty, foi feito um levantamento de sistemas similares, sejam no geral, sejam em funcionalidades específicas.
 
 Em relação à criação de eventos no sistema, algumas particularidades do Facebook serão aproveitadas. Contudo, esta rede social trata esta funcionalidade de maneira genérica, enquanto que o Gifty será focado em ocasiões particulares, em que um usuário poderá receber presentes.
 
@@ -98,13 +98,11 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Banco de Dados        |           | X         |           |         |         |         |
 | Models                |           | X         |           |         |         |         |
 | Pesquisa              |           | X         | X         |         |         |         |
-| Relatório             |           | X         | X         |         |         |         |
 | Views Admin           |           | X         | X         |         |         |         |
 | Controllers           |           | X         | X         |         |         |         |
 | Login e Restrições    |           |           | X         | X       |         |         |
 | Views Usuário         |           |           | X         | X       | X       |         |
 | Recomendações         |           |           |           | X       | X       |         |
-| Artigo                |           |           |           | X       | X       | X       |
 | Gráficos e Relatórios |           |           |           |         | X       |         |
 | Aplicativo Móvel      |           |           |           |         |         | X       |
 | Revisão               |           |           |           |         |         | X       |
