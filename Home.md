@@ -235,7 +235,7 @@ A criação de lista se dará em etapas, sendo a lista propriamente dita a últi
 
 ![Criação Lista Gifty](http://thalescastro.16mb.com/pg-lista.png)
 
-A _dashboard_ do administrador de sistema conterá os gráficos e relatórios. Os links da barra lateral estão separados de acordo com os dados no banco.
+A _dashboard_ do administrador de sistema conterá os gráficos e os relatórios. Os links da barra lateral estão separados de acordo com os dados no banco.
 
 ![Dashboard Admin Gifty](http://thalescastro.16mb.com/pg-admin.png)
 
