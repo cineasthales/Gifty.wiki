@@ -217,31 +217,31 @@ O diagrama de casos de uso a seguir destaca os papéis de Administrador de Siste
 
 # Layout do Sistema
 
-Nesta parte, serão apresentados protótipos de telas do layout do sistema.
+Nesta parte, serão apresentados protótipos de telas do _layout_ do sistema.
 
-A página inicial deve promover a ideia geral do sistema e trazer formulário de login, bem como links para cadastro de usuário e para navegação.
+A página inicial promoverá a ideia geral do sistema e trará formulário de login, bem como links para cadastro de usuário e para navegação externa.
 
-**(IMAGEM DA PÁGINA INICIAL)**
+![Página Inicial Gifty](http://thalescastro.16mb.com/pg-home.png)
 
 Haverá uma página com o formulário de cadastro do usuário.
 
-**(IMAGEM DO CADASTRO DE USUÁRIO)**
+![Cadastro Usuário Gifty](http://thalescastro.16mb.com/pg-cad.png)
 
-A página inicial do usuário deve ter as notificações, bem como atalho para criação de evento/lista.
+A página inicial do usuário terá as notificações, bem como atalho para criação de evento/lista. A barra de navegação trará links que acessam as listas (criadas e convidadas), os amigos e as configurações do usuário, bem como o _logout_.
 
-**(IMAGEM DA DASHBOARD DO USUÁRIO)**
+![Início Usuário Gifty](http://thalescastro.16mb.com/pg-user.png)
 
-Os dados de um evento, bem como a lista de presentes deste serão apresentados em página própria.
+A criação de lista se dará em etapas, sendo a lista propriamente dita a última, com campo para busca de itens, com controle de posições e com sugestões do sistema de recomendação.
 
-**(IMAGEM DA PÁGINA DE LISTA DE PRESENTES DE USUÁRIO)**
+![Criação Lista Gifty](http://thalescastro.16mb.com/pg-lista.png)
 
 A _dashboard_ do administrador de sistema conterá os gráficos e relatórios. Os links da barra lateral estão separados de acordo com os dados no banco.
 
-**(IMAGEM DA DASHBOARD DO ADMINISTRADOR DE SISTEMA)**
+![Dashboard Admin Gifty](http://thalescastro.16mb.com/pg-admin.png)
 
-O aplicativo móvel apresentará um resumo dos eventos e listas que o usuário tem acesso.
+O aplicativo móvel apresentará um resumo dos eventos que o usuário tem acesso.
 
-**(IMAGEM DO APLICATIVO MÓVEL)**
+![Android App Gifty](http://thalescastro.16mb.com/pg-cel.png)
 
 # Referências
 
