@@ -219,7 +219,7 @@ O diagrama de casos de uso a seguir destaca os papéis de Administrador de Siste
 
 Nesta parte, serão apresentados protótipos de telas do layout do sistema.
 
-A página inicial deve promover a ideia geral do sistema e trazer links de navegação para as demais páginas informativas e para as redes sociais.
+A página inicial deve promover a ideia geral do sistema e trazer formulário de login, bem como links para cadastro de usuário e para navegação.
 
 **(IMAGEM DA PÁGINA INICIAL)**
 
@@ -235,13 +235,9 @@ Os dados de um evento, bem como a lista de presentes deste serão apresentados e
 
 **(IMAGEM DA PÁGINA DE LISTA DE PRESENTES DE USUÁRIO)**
 
-A _dashboard_ do administrador de sistema conterá os gráficos e relatórios.
+A _dashboard_ do administrador de sistema conterá os gráficos e relatórios. Os links da barra lateral estão separados de acordo com os dados no banco.
 
 **(IMAGEM DA DASHBOARD DO ADMINISTRADOR DE SISTEMA)**
-
-Os tipos de dados do banco serão separados em páginas próprias na área do administrador de sistema.
-
-**(IMAGEM DA PÁGINA DE LISTA DE USUÁRIOS DO ADMINISTRADOR DE SISTEMA)**
 
 O aplicativo móvel apresentará um resumo dos eventos e listas que o usuário tem acesso.
 
