@@ -227,7 +227,7 @@ Haverá uma página com o formulário de cadastro do usuário.
 
 **(IMAGEM DO CADASTRO DE USUÁRIO)**
 
-A _dashboard_ do usuário deve ter as notificações, bem como atalhos para criação de evento/lista e para convites recebidos.
+A _dashboard_ do usuário deve ter as notificações, bem como atalho para criação de evento/lista.
 
 **(IMAGEM DA DASHBOARD DO USUÁRIO)**
 
