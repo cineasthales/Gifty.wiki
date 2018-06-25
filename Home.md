@@ -46,27 +46,27 @@ De forma a comparar e a destacar os diferenciais do Gifty, foi feito um levantam
 Em relação à criação de eventos no sistema, algumas particularidades do Facebook serão aproveitadas. Contudo, esta rede social trata esta funcionalidade de maneira genérica, enquanto que o Gifty será focado em ocasiões particulares, em que um usuário poderá receber presentes.
 
 ![Facebook](http://thalescastro.16mb.com/facebook.png)
-**Figura 1 - Tela de criação de eventos do Facebook**
+**Figura 1 - página de criação de eventos do Facebook**
 
 Diversos _websites_ disponibilizam a criação de listas para o usuário ter acesso centralizado aos itens que quer adquirir. Alguns tratam a funcionalidade de forma abrangente (como a Amazon, o Mercado Livre e a Livraria Saraiva), outros mais específica, direcionados a casamentos (por exemplo, iCasei, Americanas e Ponto Frio). O Gifty englobará qualquer evento particular.
 
 ![iCasei](http://thalescastro.16mb.com/icasei.png)
-**Figura 2 - Página inicial do site iCasei**
+**Figura 2 - página inicial do _site_ iCasei**
 
 Haverá a possibilidade de estabelecimento de uma ordem de preferência (_ranking_) entre os itens da lista. A plataforma de jogos digitais Steam possui funcionalidade semelhante a esta.
 
 ![Steam](http://thalescastro.16mb.com/steam.png)
-**Figura 3 - Lista de desejos do Steam**
+**Figura 3 - lista de desejos da plataforma de games Steam**
 
 O Mercado Livre também é um _site_ referência no sentido de que recomenda produtos a partir de buscas, de compras e de visualizações do usuário. Ou seja, o histórico e os cliques de quem visita são registrados, algo que estará presente no Gifty.
 
 ![Mercado Livre](http://thalescastro.16mb.com/ml.png)
-**Figura 4 - Página inicial do Mercado Livre com recomendações**
+**Figura 4 - página inicial do Mercado Livre com recomendações**
 
 Redes sociais _mediatracking_, como o Filmow (de cinema e de séries de televisão) e o Skoob (de livros) apresentam recomendações com base nas categorias dos itens. Esta é uma característica a ser igualmente considerada na feitura do sistema de recomendação deste projeto.
 
 ![Filmow](http://thalescastro.16mb.com/filmow.png)
-**Figura 5 - Página de filme do Filmow com recomendações**
+**Figura 5 - página de filme do _site_ Filmow com recomendações**
 
 # Objetivos
 
@@ -211,14 +211,14 @@ Os diagramas permitem uma visualização detalhada de alguns aspectos deste proj
 O diagrama entidade-relacionamento abaixo projeta o banco de dados de acordo com as necessidades deste sistema. Serão implementadas tabelas para usuários, endereços, telefones, categorias, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convites e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
 
 ![ER Gifty](http://thalescastro.16mb.com/er7.png)
-**Figura 6 - Diagrama entidade-relacionamento do Gifty**
+**Figura 6 - diagrama entidade-relacionamento do Gifty**
 
 ## Diagrama de Casos de Uso
 
 O diagrama de casos de uso a seguir destaca os papéis de Administrador de Sistema, Usuário, Anfitrião e Convidado, bem como quais recursos são destinados a cada um. Importante destacar que Anfitrião e Convidado são herdeiros das funcionalidades de Usuário, dependendo do evento.
 
 ![Casos de Uso Gifty](http://thalescastro.16mb.com/uc1.png)
-**Figura 7 - Diagrama de casos de uso do Gifty**
+**Figura 7 - diagrama de casos de uso do Gifty**
 
 # Layout do Sistema
 
@@ -227,32 +227,32 @@ Nesta parte, serão apresentados protótipos de telas do _layout_ do sistema.
 A página inicial promoverá a ideia geral do sistema e trará formulário de login, bem como links para cadastro de usuário e para navegação externa.
 
 ![Página Inicial Gifty](http://thalescastro.16mb.com/pg-home.png)
-**Figura 8 - Protótipo de página inicial do Gifty**
+**Figura 8 - protótipo de página inicial do Gifty**
 
 Haverá uma página com o formulário de cadastro do usuário.
 
 ![Cadastro Usuário Gifty](http://thalescastro.16mb.com/pg-cad.png)
-**Figura 9 - Protótipo de página de cadastro de usuário do Gifty**
+**Figura 9 - protótipo de página de cadastro de usuário do Gifty**
 
 A página inicial do usuário terá as notificações, bem como atalho para criação de evento/lista. A barra de navegação trará links que acessam as listas (criadas e convidadas), os amigos e as configurações do usuário, bem como o _logout_.
 
 ![Início Usuário Gifty](http://thalescastro.16mb.com/pg-user.png)
-**Figura 10 - Protótipo de página inicial de usuário do Gifty**
+**Figura 10 - protótipo de página inicial de usuário do Gifty**
 
 A criação de lista se dará em etapas, sendo a lista propriamente dita a última, com campo para busca de itens, com controle de posições e com sugestões do sistema de recomendação.
 
 ![Criação Lista Gifty](http://thalescastro.16mb.com/pg-lista.png)
-**Figura 11 - Protótipo de página de criação de lista do Gifty**
+**Figura 11 - protótipo de página de criação de lista do Gifty**
 
 A _dashboard_ do administrador de sistema conterá os gráficos e os relatórios. Os links da barra lateral estão separados de acordo com os dados no banco.
 
 ![Dashboard Admin Gifty](http://thalescastro.16mb.com/pg-admin.png)
-**Figura 12 - Protótipo de _dashboard_ de administrador do Gifty**
+**Figura 12 - protótipo de _dashboard_ de administrador do Gifty**
 
 O aplicativo móvel apresentará um resumo dos eventos que o usuário tem acesso.
 
 ![Android App Gifty](http://thalescastro.16mb.com/pg-cel.png)
-**Figura 13 - Protótipo de tela do aplicativo Android do Gifty**
+**Figura 13 - protótipo de tela do aplicativo Android do Gifty**
 
 # Referências
 
