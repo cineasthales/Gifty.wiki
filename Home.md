@@ -46,6 +46,7 @@ De forma a comparar e a destacar os diferenciais do Gifty, foi feito um levantam
 Em relação à criação de eventos no sistema, algumas particularidades do Facebook serão aproveitadas. Contudo, esta rede social trata esta funcionalidade de maneira genérica, enquanto que o Gifty será focado em ocasiões particulares, em que um usuário poderá receber presentes.
 
 ![Facebook](http://thalescastro.16mb.com/facebook.png)
+**Figura 1 - Tela de criação de eventos do Facebook**
 
 Diversos _websites_ disponibilizam a criação de listas para o usuário ter acesso centralizado aos itens que quer adquirir. Alguns tratam a funcionalidade de forma abrangente (como a Amazon, o Mercado Livre e a Livraria Saraiva), outros mais específica, direcionados a casamentos (por exemplo, iCasei, Americanas e Ponto Frio). O Gifty englobará qualquer evento particular.
 
