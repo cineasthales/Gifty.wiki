@@ -68,6 +68,8 @@ Redes sociais _mediatracking_, como o Filmow (Figura 5), de cinema e de séries 
 ![Filmow](http://thalescastro.16mb.com/filmow.png)
 _Figura 5 - página de filme do _site_ Filmow com recomendações_
 
+Portanto, mesmo que o Gifty tenha funcionalidades presentes em outras plataformas, especialmente em relação às criações de eventos e de listas, bem como no tipo de sistema de recomendação, esta base será apenas em parte, já que buscar-se-á explorar as características elencadas na motivação/justificativa para evidenciar seu diferencial.
+
 # Objetivos
 
 Os objetivos estão elencados de maneira a direcionar o desenvolvimento deste trabalho. Estão divididos em geral e em específicos.
