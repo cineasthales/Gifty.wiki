@@ -212,7 +212,7 @@ Os diagramas permitem uma visualização detalhada de alguns aspectos deste proj
 
 O diagrama entidade-relacionamento (Figura 6) projeta o banco de dados de acordo com as necessidades deste sistema. Serão implementadas tabelas para usuários, endereços, telefones, categorias, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convites e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
 
-![ER Gifty](http://thalescastro.16mb.com/er7.png)
+![ER Gifty](http://thalescastro.16mb.com/er8.png)
 _Figura 6 - diagrama entidade-relacionamento do Gifty_
 
 ## Diagrama de Casos de Uso
