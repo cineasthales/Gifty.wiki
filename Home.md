@@ -259,19 +259,34 @@ _Figura 13 - protótipo de tela do aplicativo Android do Gifty_
 
 # Referências
 
-* Adomavicius, G. e Tuzhilin, A. (2005), _Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions_, http://pages.stern.nyu.edu/~atuzhili/pdf/TKDE-Paper-as-Printed.pdf, Junho.
-* Android Developers (2018), https://developer.android.com, Junho.
-* CodeIgniter Web Framework (2018), https://codeigniter.com, Junho.
-* FontAwesome (2018), http://fontawesome.io, Junho.
-* Gabardo, A. (2015), _Criando um E-Commerce com CodeIgniter_, Novatec, 1ª edição.
-* HTML & CSS - W3C (2018), https://www.w3.org/standards/webdesign/htmlcss, Junho.
-* Iepsen, E. (2018), _Lógica de Programação e Algoritmos com JavaScript_, Novatec, 1ª edição.
-* JavaScript.com (2018), https://www.javascript.com, Junho.
-* JQuery (2018), https://jquery.com, Junho.
-* Lecheta, R. (2015), _Google Android_, Novatec, 4ª edição.
-* Mercado Livre Developer Center (2018), https://developers.mercadolivre.com.br/, Junho.
-* PHP: Hypertext Preprocessor (2018), https://secure.php.net, Junho.
-* MySQL (2018), https://www.mysql.com, Junho.
-* República Virtual (2018), http://republicavirtual.com.br/cep, Junho.
-* Silva, M. (2015), _Fundamentos de HTML5 e CCS5_, Novatec, 1ª edição.
-* Silva, M. (2014), _Web Design Responsivo_, Novatec, 1ª edição.
+Adomavicius, G. e Tuzhilin, A. (2005), _Toward the Next Generation of Recommender Systems: A Survey of the State-of-the-Art and Possible Extensions_, http://pages.stern.nyu.edu/~atuzhili/pdf/TKDE-Paper-as-Printed.pdf, Junho.
+
+Android Developers (2018), https://developer.android.com, Junho.
+
+CodeIgniter Web Framework (2018), https://codeigniter.com, Junho.
+
+FontAwesome (2018), http://fontawesome.io, Junho.
+
+Gabardo, A. (2015), _Criando um E-Commerce com CodeIgniter_, Novatec, 1ª edição.
+
+HTML & CSS - W3C (2018), https://www.w3.org/standards/webdesign/htmlcss, Junho.
+
+Iepsen, E. (2018), _Lógica de Programação e Algoritmos com JavaScript_, Novatec, 1ª edição.
+
+JavaScript.com (2018), https://www.javascript.com, Junho.
+
+JQuery (2018), https://jquery.com, Junho.
+
+Lecheta, R. (2015), _Google Android_, Novatec, 4ª edição.
+
+Mercado Livre Developer Center (2018), https://developers.mercadolivre.com.br/, Junho.
+
+PHP: Hypertext Preprocessor (2018), https://secure.php.net, Junho.
+
+MySQL (2018), https://www.mysql.com, Junho.
+
+República Virtual (2018), http://republicavirtual.com.br/cep, Junho.
+
+Silva, M. (2015), _Fundamentos de HTML5 e CCS5_, Novatec, 1ª edição.
+
+Silva, M. (2014), _Web Design Responsivo_, Novatec, 1ª edição.
