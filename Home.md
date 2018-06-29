@@ -48,7 +48,7 @@ Em relação à criação de eventos no sistema, algumas particularidades do Fac
 ![Facebook](http://thalescastro.16mb.com/facebook.png)
 _Figura 1 - página de criação de eventos do Facebook_
 
-Diversos _websites_ disponibilizam a criação de listas para o usuário ter acesso centralizado aos itens que quer adquirir. Alguns tratam a funcionalidade de forma abrangente (como a Amazon, o Mercado Livre e a Livraria Saraiva), outros mais específica, direcionados a casamentos (por exemplo, iCasei - Figura 2 -, Americanas e Ponto Frio). O Gifty englobará qualquer evento particular.
+Diversos _websites_ disponibilizam a criação de listas para o usuário ter acesso centralizado aos itens que quer adquirir. Alguns tratam a funcionalidade de forma abrangente (como a Amazon, o Mercado Livre e a Livraria Saraiva), outros mais específica, sendo direcionados a casamentos (por exemplo, Americanas e Ponto Frio). O iCasei (Figura 2) é do segundo grupo e cobra uma porcentagem dos itens comprados, contudo, além do Gifty abranger qualquer evento particular, será grátis para o usuário final.
 
 ![iCasei](http://thalescastro.16mb.com/icasei.png)
 _Figura 2 - página inicial do _site_ iCasei_
