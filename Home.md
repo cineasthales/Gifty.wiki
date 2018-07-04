@@ -287,6 +287,6 @@ MySQL (2018), https://www.mysql.com, Junho.
 
 República Virtual (2018), http://republicavirtual.com.br/cep, Junho.
 
-Silva, M. (2015), _Fundamentos de HTML5 e CCS5_, Novatec, 1ª edição.
+Silva, M. (2015), _Fundamentos de HTML5 e CCS3_, Novatec, 1ª edição.
 
 Silva, M. (2014), _Web Design Responsivo_, Novatec, 1ª edição.
