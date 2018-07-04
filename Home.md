@@ -10,7 +10,7 @@ Thales Cézar Castro
 
 ## Orientador
 
-Edécio Fernando Iepsen
+Prof. Dr. Edécio Fernando Iepsen
 
 ## Motivação / Justificativa
 A criação de listas de presentes é uma atividade comum para certos tipos de eventos particulares, como casamentos e formaturas. A grande vantagem desta prática é unir o útil ao agradável: o anfitrião ganhará produtos que realmente deseja e o convidado será guiado a escolher alguns dos itens que estarão elencados em tal documento. Portanto, é uma forma de evitar repetições, incompatibilidades e constrangimentos.
