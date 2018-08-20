@@ -17,15 +17,15 @@ A criação de listas de presentes é uma atividade comum para certos tipos de e
 
 Contudo, existem limitações em tal prática, pois com frequência as listas de presentes estão vinculadas a uma loja, a uma rede ou a um _site_ específicos. Isto limita a liberdade dos convidados em pesquisarem preços melhores, já que é necessária a marcação daquilo que já foi comprado. Somando-se a isso, quando a lista encontra-se exclusivamente em um estabelecimento físico, o deslocamento até o local apenas para fazer a seleção do produto pode ser um transtorno.
 
-O Gifty tem a proposta de ser um sistema que permitirá que usuários criem e administrem listas de presentes para diversos tipos de ocasiões particulares, incluindo as supracitadas, aniversários e datas comemorativas, por exemplo. Desta forma, manter-se-á o objetivo desta espécie de documento, que é o de definir com o que o convidado pode presentear, sem risco de errar ou de dar algo repetido. Além disso, haverá a facilidade de se realizar este processo remotamente, sendo igualmente possível descrever o evento a ser organizado, elencar os itens por uma ordem de preferência e convidar amigos a acessarem tais dados, podendo estes marcarem diretamente aquilo que comprarem. Isto tudo de uma maneira que o anfitrião não saiba o que efetivamente ganhará até o momento do recebimento de fato.
+O Gifty tem a proposta de ser um sistema que permita que usuários criem e administrem listas de presentes para diversos tipos de ocasiões particulares, incluindo as supracitadas, aniversários e datas comemorativas, por exemplo. Desta forma, manter-se-á o objetivo desta espécie de documento, que é o de definir com o que o convidado pode presentear, sem risco de errar ou de dar algo repetido. Além disso, há a facilidade de se realizar este processo remotamente, sendo igualmente possível descrever o evento a ser organizado, elencar os itens por uma ordem de preferência e convidar amigos a acessarem tais dados, podendo as compras serem marcadas diretamente. Isto tudo de uma maneira que o anfitrião não saiba o que efetivamente ganhará até o momento do recebimento de fato.
 
-Também é preciso salientar que o Gifty não se limitará a somente possuir a funcionalidade de administração de listas de presentes, já que o objetivo é deixar esta tarefa mais prática. Um dos recursos a serem implantados com este fim é uma _Application Programming Interface_ (API) para resgatar dados de produtos existentes em outro sistema. Desta forma, o usuário não precisa se preocupar em definir todos os detalhes dos itens que deseja.
+Também é preciso salientar que o Gifty não se limita a somente possuir a funcionalidade de administração de listas de presentes, já que o objetivo é deixar esta tarefa mais prática. Um dos recursos implantados com este fim é uma _Application Programming Interface_ (API) para resgatar dados de produtos existentes em outro sistema. Desta forma, o usuário não precisa se preocupar em definir todos os detalhes dos itens que deseja.
 
-Outra funcionalidade que será inserida visando favorecer a construção das listas de presentes é um sistema de recomendação. Os motivos de sua implantação são o de ser uma ferramenta amplamente utilizada em diversas plataformas (Netflix, Spotify, Amazon, Facebook, etc.) e o de ter atualmente a característica de poder ser altamente personalizável (Adomavicius e Tuzhilin, 2005). O Gifty o estruturará por base em conteúdo, na qual, segundo os autores, o usuário visualizará itens similares aos que preferiu no passado. Isto significa que dados específicos serão armazenados com esta finalidade (interesses marcados, histórico de listas e cliques em anúncios, neste caso).
+Outra funcionalidade inserida visando favorecer a construção das listas de presentes é um sistema de recomendação. Os motivos de sua implantação são o de ser uma ferramenta amplamente utilizada em diversas plataformas (Netflix, Spotify, Amazon, Facebook, etc.) e o de ter atualmente a característica de poder ser altamente personalizável (Adomavicius e Tuzhilin, 2005). O Gifty o estrutura por base em conteúdo, na qual, segundo os autores, o usuário visualizará itens similares aos que preferiu no passado. Isto significa que dados específicos são armazenados com esta finalidade (interesses marcados, histórico de listas e cliques em anúncios, neste caso).
 
 Um aspecto a ser igualmente destacado é que o Gifty terá um módulo de desenvolvimento em Android. A razão para isto é que cada vez mais pessoas estão utilizando _smartphones_ e _tablets_, com mais de 3 bilhões de usuários no mundo (Lecheta, 2015). Somando-se a isto, o autor destaca que este é o sistema operacional móvel mais usado no planeta, bem como que diversos fabricantes o adotaram como padrão e contribuem para o seu crescimento. A presença de um aplicativo _mobile_ do Gifty, portanto, também será um favorecedor para o usuário, no sentido de consultar alguns dos dados igualmente acessíveis pela versão em navegadores _web_.
 
-Por fim, é preciso apresentar de que forma pretende-se manter o sistema financeiramente. Por ter características que assemelharão o Gifty a uma rede social, não é conveniente o requisito de compra ou a cobrança de mensalidade. Portanto, a solução encontrada é por meio de anúncios de empresas parceiras, as quais terão acesso a gráficos e a relatórios gerados a partir das atividades dos usuários. Desta forma, poderão analisá-los para que decidam quanto à adição ou à manutenção de sua publicidade.
+Por fim, é preciso apresentar de que forma o sistema manter-se-á financeiramente. Por ter características que assemelham o Gifty a uma rede social, não é conveniente o requisito de compra ou a cobrança de mensalidade. Portanto, a solução encontrada é por meio de anúncios de empresas parceiras, as quais terão acesso a gráficos e a relatórios gerados a partir das atividades dos usuários. Desta forma, poderão analisá-los para que decidam quanto à adição ou à manutenção de sua publicidade.
 
 # Referencial Teórico
 
@@ -33,42 +33,42 @@ Esta porção identifica o referencial teórico para viabilizar o desenvolviment
 
 ## Linguagens e Tecnologias
 
-O Gifty será um sistema voltado à _web_. Portanto, será desenvolvido com a utilização de diversas linguagens, incluindo: PHP para programação voltada ao servidor (PHP: Hypertext Preprocessor, 2018); mySQL como sistema gerenciador de banco de dados (MySQL, 2018); HTML para marcação de conteúdo das páginas, bem como CSS para estilização (HTML & CSS - W3C, 2018; Silva, 2015); JavaScript para programação _front-end_ (JavaScript.com, 2018), definindo o comportamento dos elementos do _site_ (Iepsen, 2018) e Java para o aplicativo móvel em Android (Android Developers, 2018).
+O Gifty é um sistema voltado à _web_. Portanto, é desenvolvido com a utilização de diversas linguagens, incluindo: PHP para programação voltada ao servidor (PHP: Hypertext Preprocessor, 2018); mySQL como sistema gerenciador de banco de dados (MySQL, 2018); HTML para marcação de conteúdo das páginas, bem como CSS para estilização (HTML & CSS - W3C, 2018; Silva, 2015); JavaScript para programação _front-end_ (JavaScript.com, 2018), definindo o comportamento dos elementos do _site_ (Iepsen, 2018) e Java para o aplicativo móvel em Android (Android Developers, 2018).
 
-Dentre as ferramentas adicionais, o Gifty será estruturado a partir do _framework_ CodeIgniter (CodeIgniter Web Framework, 2018). Além disso, duas bibliotecas serão usadas: jQuery, visando a agilidade na feitura de algumas rotinas em JavaScript (JQuery, 2018) e FontAwesome, que conta com uma grande quantidade de ícones personalizáveis (FontAwesome, 2018). As APIs CEP República Virtual e Mercado Livre visam a agilidade e a consistência no cadastramento de endereços e de produtos, respectivamente (República Virtual, 2018; Mercado Livre Developer Center, 2018).
+Dentre as ferramentas adicionais, o Gifty é estruturado a partir do _framework_ CodeIgniter (CodeIgniter Web Framework, 2018). Além disso, duas bibliotecas são usadas: jQuery, visando a agilidade na feitura de algumas rotinas em JavaScript (JQuery, 2018) e FontAwesome, que conta com uma grande quantidade de ícones personalizáveis (FontAwesome, 2018). As APIs CEP República Virtual e Mercado Livre visam a agilidade e a consistência no cadastramento de endereços e de produtos, respectivamente (República Virtual, 2018; Mercado Livre Developer Center, 2018).
 
-Vale destacar que alguns padrões de desenvolvimento serão aplicados. Um deles é o _Model-View-Controller_ (MVC), que separa o projeto em três camadas distintas: controle de fluxos e carregamento de recursos (_Controllers_), modelagem de objetos (_Models_) e apresentação (_Views_), conforme Gabardo (2015), tornando a estrutura de classes mais organizada. Outra observância é o _Web Design_ Responsivo, que é o _design_ capaz de "responder" às características do dispositivo ao qual é servido, com a finalidade de se acomodar melhor à área em que acessado (_smartphone_, _tablet_, _desktop_, etc.), segundo Silva (2014).
+Vale destacar que alguns padrões de desenvolvimento são aplicados. Um deles é o _Model-View-Controller_ (MVC), que separa o projeto em três camadas distintas: controle de fluxos e carregamento de recursos (_Controllers_), modelagem de objetos (_Models_) e apresentação (_Views_), conforme Gabardo (2015), tornando a estrutura de classes mais organizada. Outra observância é o _Web Design_ Responsivo, que é o _design_ capaz de "responder" às características do dispositivo ao qual é servido, com a finalidade de se acomodar melhor à área em que acessado (_smartphone_, _tablet_, _desktop_, etc.), segundo Silva (2014).
 
 ## Sistemas Similares
 
 De forma a comparar e a destacar os diferenciais do Gifty, foi feito um levantamento de sistemas similares, seja no geral, seja em funcionalidades específicas.
 
-Em relação à criação de eventos no sistema, algumas particularidades do Facebook (Figura 1) serão aproveitadas. Contudo, esta rede social trata esta funcionalidade de maneira genérica, enquanto que o Gifty será focado em ocasiões particulares, em que um usuário poderá receber presentes.
+Em relação à criação de eventos no sistema, algumas particularidades do Facebook (Figura 1) são aproveitadas. Contudo, esta rede social trata esta funcionalidade de maneira genérica, enquanto que o Gifty é focado em ocasiões particulares, em que um usuário poderá receber presentes.
 
 ![Facebook](http://thalescastro.16mb.com/facebook.png)
 _Figura 1 - página de criação de eventos do Facebook_
 
-Diversos _websites_ disponibilizam a criação de listas para o usuário ter acesso centralizado aos itens que quer adquirir. Alguns tratam a funcionalidade de forma abrangente (como a Amazon, o Mercado Livre e a Livraria Saraiva), outros mais específica, sendo direcionados a casamentos (por exemplo, Americanas e Ponto Frio). O iCasei (Figura 2) é do segundo grupo e cobra uma porcentagem dos itens comprados, contudo, além do Gifty abranger qualquer evento particular, será grátis para o usuário final.
+Diversos _websites_ disponibilizam a criação de listas para o usuário ter acesso centralizado aos itens que quer adquirir. Alguns tratam a funcionalidade de forma abrangente (como a Amazon, o Mercado Livre e a Livraria Saraiva), outros mais específica, sendo direcionados a casamentos (por exemplo, Americanas e Ponto Frio). O iCasei (Figura 2) é do segundo grupo e cobra uma porcentagem dos itens comprados, contudo, além do Gifty abranger qualquer evento particular, é grátis para o usuário final.
 
 ![iCasei](http://thalescastro.16mb.com/icasei.png)
 _Figura 2 - página inicial do _site_ iCasei_
 
-Haverá a possibilidade de estabelecimento de uma ordem de preferência (_ranking_) entre os itens da lista. A plataforma de jogos digitais Steam (Figura 3) possui funcionalidade semelhante a esta.
+Há a possibilidade de estabelecimento de uma ordem de preferência (_ranking_) entre os itens da lista. A plataforma de jogos digitais Steam (Figura 3) possui funcionalidade semelhante a esta.
 
 ![Steam](http://thalescastro.16mb.com/steam.png)
 _Figura 3 - lista de desejos da plataforma de jogos digitais Steam_
 
-O Mercado Livre (Figura 4) também é um _site_ referência no sentido de que recomenda produtos a partir de buscas, de compras e de visualizações do usuário. Ou seja, o histórico e os cliques de quem visita são registrados, algo que estará presente no Gifty.
+O Mercado Livre (Figura 4) também é um _site_ referência no sentido de que recomenda produtos a partir de buscas, de compras e de visualizações do usuário. Ou seja, o histórico e os cliques de quem visita são registrados, algo que está presente no Gifty.
 
 ![Mercado Livre](http://thalescastro.16mb.com/ml.png)
 _Figura 4 - página inicial do Mercado Livre com recomendações_
 
-Redes sociais _mediatracking_, como o Filmow (Figura 5), de cinema e de séries de televisão, e o Skoob, de livros, apresentam recomendações com base nas categorias dos itens. Esta é uma característica a ser igualmente considerada na feitura do sistema de recomendação deste projeto.
+Redes sociais _mediatracking_, como o Filmow (Figura 5), de cinema e de séries de televisão, e o Skoob, de livros, apresentam recomendações com base nas categorias dos itens. Esta é uma característica igualmente considerada na feitura do sistema de recomendação deste projeto.
 
 ![Filmow](http://thalescastro.16mb.com/filmow.png)
 _Figura 5 - página de filme do _site_ Filmow com recomendações_
 
-Portanto, mesmo que o Gifty tenha funcionalidades presentes em outras plataformas, especialmente em relação às criações de eventos e de listas, bem como no tipo de sistema de recomendação, esta base será apenas em parte, já que buscar-se-á explorar as características elencadas na motivação/justificativa para evidenciar o diferencial.
+Portanto, mesmo que o Gifty tenha funcionalidades presentes em outras plataformas, especialmente em relação às criações de eventos e de listas, bem como no tipo de sistema de recomendação, esta base será apenas em parte, já que busca-se explorar as características elencadas na motivação/justificativa para evidenciar o diferencial.
 
 # Objetivos
 
@@ -88,9 +88,9 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [x] Realizar pesquisa para possibilitar o desenvolvimento do trabalho, que abranja revisão teórica, estudo de ferramentas (APIs, _frameworks_ e bibliotecas) e busca de sistemas similares (Pesquisa);
 - [x] Criar e desenvolver as _views_ de conteúdos secundários e principais das páginas de Administradores de Sistema (Views Admin);
 - [x] Criar e desenvolver as _controllers_ para intermediar _views_ e _models_ (Controllers);
-- [ ] Criar e desenvolver as rotinas relacionadas ao _login_ e às restrições de acesso para usuários (Login e Restrições);
+- [x] Criar e desenvolver as rotinas relacionadas às recomendações de itens para listas (Recomendações);
 - [ ] Criar e desenvolver as _views_ de conteúdos secundários e principais das páginas de Usuário (Views Usuário);
-- [ ] Criar e desenvolver as rotinas relacionadas às recomendações de itens para listas (Recomendações);
+- [ ] Criar e desenvolver as rotinas relacionadas ao _login_ e às restrições de acesso para usuários (Login e Restrições);
 - [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
 - [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
 - [ ] Revisar toda a implantação do projeto, realizando correções finais em _front-end_ e em _back-end_ (Revisão).
@@ -133,14 +133,14 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Cadastrar anúncios
 - [x] Cadastrar tipos de ações de usuários
 - [x] Cadastrar tipos de ações de eventos
-- [ ] Adicionar itens à lista de presentes de evento
-- [ ] Alterar prioridade de itens na lista de evento
+- [x] Adicionar itens à lista de presentes de evento
+- [x] Alterar prioridade de itens na lista de evento
 - [ ] Receber notificações por email
 - [ ] Fazer amizade
 - [ ] Desfazer amizade
 - [ ] Bloquear amigo
 - [ ] Desbloquear amigo
-- [ ] Convidar amigos para evento
+- [x] Convidar amigos para evento
 - [ ] Desfazer convite para evento
 - [ ] Marcar comparecimento a evento
 - [ ] Desmarcar comparecimento a evento
@@ -151,7 +151,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Registrar _log_ de ações de usuários
 - [x] Registrar _log_ de ações em eventos
 - [x] Vincular interesses a usuários
-- [ ] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
+- [x] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
 - [ ] Organizar amigos por nome
 - [ ] Organizar amigos por data de início da amizade
 - [ ] Organizar eventos por data e hora
@@ -210,7 +210,7 @@ Os diagramas permitem uma visualização detalhada de alguns aspectos deste proj
 
 ## Diagrama Entidade-Relacionamento
 
-O diagrama entidade-relacionamento (Figura 6) projeta o banco de dados de acordo com as necessidades deste sistema. Serão implementadas tabelas para usuários, endereços, telefones, categorias, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos serão gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
+O diagrama entidade-relacionamento (Figura 6) projeta o banco de dados de acordo com as necessidades deste sistema. Serão implementadas tabelas para usuários, endereços, telefones, categorias, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos são gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
 
 ![ER Gifty](http://thalescastro.16mb.com/er8.png)
 _Figura 6 - diagrama entidade-relacionamento do Gifty_
@@ -224,34 +224,34 @@ _Figura 7 - diagrama de casos de uso do Gifty_
 
 # Layout do Sistema
 
-Nesta parte, serão apresentados protótipos de telas do _layout_ do sistema.
+Nesta parte, são apresentados os protótipos de telas do _layout_ do sistema.
 
-A página inicial (Figura 8) promoverá a ideia geral do sistema e trará formulário de login, bem como links para cadastro de usuário e para navegação externa.
+A página inicial (Figura 8) promove a ideia geral do sistema e traz formulário de login, bem como links para cadastro de usuário e para navegação externa.
 
 ![Página Inicial Gifty](http://thalescastro.16mb.com/pg-home.png)
 _Figura 8 - protótipo de página inicial do Gifty_
 
-Haverá uma página com o formulário de cadastro do usuário (Figura 9).
+Há uma página com o formulário de cadastro do usuário (Figura 9).
 
 ![Cadastro Usuário Gifty](http://thalescastro.16mb.com/pg-cad.png)
 _Figura 9 - protótipo de página de cadastro de usuário do Gifty_
 
-A página inicial do usuário (Figura 10) terá as notificações, bem como atalho para criação de evento/lista. A barra de navegação trará links que acessam as listas (criadas e convidadas), os amigos e as configurações do usuário, bem como o _logout_.
+A página inicial do usuário (Figura 10) tem as notificações, bem como atalho para criação de evento/lista. A barra de navegação trará links que acessam as listas (criadas e convidadas), os amigos e as configurações do usuário, bem como o _logout_.
 
 ![Início Usuário Gifty](http://thalescastro.16mb.com/pg-user.png)
 _Figura 10 - protótipo de página inicial de usuário do Gifty_
 
-A criação de lista se dará em etapas, sendo a lista propriamente dita a última, com campo para busca de itens, com controle de posições e com sugestões do sistema de recomendação (Figura 11).
+A criação de lista é dada em etapas, sendo a lista propriamente dita a última, com campo para busca de itens, com controle de posições e com sugestões do sistema de recomendação (Figura 11).
 
 ![Criação Lista Gifty](http://thalescastro.16mb.com/pg-lista.png)
 _Figura 11 - protótipo de página de criação de lista do Gifty_
 
-A _dashboard_ do administrador de sistema (Figura 12) conterá os gráficos e os relatórios. Os links da barra lateral estão separados de acordo com os dados no banco.
+A _dashboard_ do administrador de sistema (Figura 12) contém os gráficos e os relatórios. Os links da barra lateral estão separados de acordo com os dados no banco.
 
 ![Dashboard Admin Gifty](http://thalescastro.16mb.com/pg-admin.png)
 _Figura 12 - protótipo de _dashboard_ de administrador do Gifty_
 
-O aplicativo móvel apresentará um resumo dos eventos que o usuário tem acesso (Figura 13).
+O aplicativo móvel apresenta um resumo dos eventos que o usuário tem acesso (Figura 13).
 
 ![Android App Gifty](http://thalescastro.16mb.com/pg-cel.png)
 
