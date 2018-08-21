@@ -97,22 +97,22 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 
 # Cronograma
 
-O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos específicos acima descritos. Todos os prazos estão no ano de 2018 e são baseados nas datas de bancas e de entregas previamente estabelecidas. As datas de TCC II ainda serão definidas, portanto a representação, por enquanto, é por um número correspondente à banca ou à entrega da disciplina.
+O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos específicos acima descritos. Todos os prazos estão no ano de 2018 e são baseados nas datas de bancas e de entregas previamente estabelecidas.
 
-| Etapa                 | Até 01/04 | Até 19/05 | Até 25/06 | TCC II¹ | TCC II² | TCC II³ |
-| --------------------- | --------- | --------- | --------- | ------- | ------- | ------- |
-| Proposta              | X         |           |           |         |         |         |
-| Banco de Dados        |           | X         |           |         |         |         |
-| Models                |           | X         |           |         |         |         |
-| Pesquisa              |           | X         | X         |         |         |         |
-| Views Admin           |           | X         | X         |         |         |         |
-| Controllers           |           | X         | X         |         |         |         |
-| Login e Restrições    |           |           | X         | X       |         |         |
-| Views Usuário         |           |           | X         | X       | X       |         |
-| Recomendações         |           |           |           | X       | X       |         |
-| Gráficos e Relatórios |           |           |           |         | X       |         |
-| Aplicativo Móvel      |           |           |           |         |         | X       |
-| Revisão               |           |           |           |         |         | X       |
+| Etapa                 | Até 01/04 | Até 19/05 | Até 25/06 | Até 21/09 | Até 28/10 | Até 09/12 |
+| --------------------- | --------- | --------- | --------- | --------- | --------- | --------- |
+| Proposta              | X         |           |           |           |           |           |
+| Banco de Dados        |           | X         |           |           |           |           |
+| Models                |           | X         |           |           |           |           |
+| Pesquisa              |           | X         | X         |           |           |           |
+| Views Admin           |           | X         | X         |           |           |           |
+| Controllers           |           | X         | X         |           |           |           |
+| Recomendações         |           |           | X         | X         |           |           |
+| Login e Restrições    |           |           | X         | X         |           |           |
+| Views Usuário         |           |           | X         | X         | X         |           |
+| Gráficos e Relatórios |           |           |           |           | X         |           |
+| Aplicativo Móvel      |           |           |           |           |           | X         |
+| Revisão               |           |           |           |           |           | X         |
 
 # Levantamento de Requisitos
 
