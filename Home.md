@@ -58,7 +58,7 @@ Há a possibilidade de estabelecimento de uma ordem de preferência (_ranking_) 
 ![Steam](http://thalescastro.16mb.com/steam.png)
 _Figura 3 - lista de desejos da plataforma de jogos digitais Steam_
 
-O Mercado Livre (Figura 4) também é um _site_ referência no sentido de que recomenda produtos a partir de buscas, de compras e de visualizações do usuário. Ou seja, o histórico e os cliques de quem visita são registrados, algo que está presente no Gifty.
+O Mercado Livre (Figura 4) também é um _site_ referência no sentido de que recomenda produtos a partir de buscas, de compras e de visualizações do usuário. Ou seja, o histórico e os cliques de quem visita são registrados, algo que está presente no Gifty. A plataforma Steam também traz indicações de jogos com base nestes tipos de dados.
 
 ![Mercado Livre](http://thalescastro.16mb.com/ml.png)
 _Figura 4 - página inicial do Mercado Livre com recomendações_
@@ -67,6 +67,15 @@ Redes sociais _mediatracking_, como o Filmow (Figura 5), de cinema e de séries 
 
 ![Filmow](http://thalescastro.16mb.com/filmow.png)
 _Figura 5 - página de filme do _site_ Filmow com recomendações_
+
+Segue abaixo um quadro comparativo entre o Gifty e os sistemas destacados.
+
+| Característica                        | Facebook | iCasei | Steam | Mercado Livre | Filmow | Gifty |
+| ------------------------------------- | -------- | ------ | ----- | ------------- | ------ | ----- |
+| Criação de qualquer evento particular | X        |        |       |               |        | X     | 
+| Listas de desejos / presentes         |          | X      | X     | X             |        | X     |
+| Ordem de preferência entre os itens   |          |        | X     |               |        | X     |
+| Recomendações por conteúdo            |          |        | X     | X             | X      | X     |
 
 Portanto, mesmo que o Gifty tenha funcionalidades presentes em outras plataformas, especialmente em relação às criações de eventos e de listas, bem como no tipo de sistema de recomendação, esta base será apenas em parte, já que busca-se explorar as características elencadas na motivação/justificativa para evidenciar o diferencial.
 
