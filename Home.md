@@ -119,7 +119,7 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Recomendações         |           |           | X         | X         |           |           |
 | Login e Restrições    |           |           | X         | X         |           |           |
 | Views Usuário         |           |           | X         | X         | X         |           |
-| Gráficos e Relatórios |           |           |           |           | X         |           |
+| Gráficos e Relatórios |           |           |           |           | X         | X         |
 | Aplicativo Móvel      |           |           |           |           |           | X         |
 | Revisão               |           |           |           |           |           | X         |
 
