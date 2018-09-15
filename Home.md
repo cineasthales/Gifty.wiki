@@ -117,7 +117,7 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Views Admin           |           | X         | X         |           |           |           |
 | Controllers           |           | X         | X         |           |           |           |
 | Recomendações         |           |           | X         | X         |           |           |
-| Login e Restrições    |           |           | X         | X         |           |           |
+| Login e Restrições    |           |           | X         | X         | X         |           |
 | Views Usuário         |           |           | X         | X         | X         |           |
 | Gráficos e Relatórios |           |           |           |           | X         | X         |
 | Aplicativo Móvel      |           |           |           |           |           | X         |
@@ -145,14 +145,14 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Adicionar itens à lista de presentes de evento
 - [x] Alterar prioridade de itens na lista de evento
 - [ ] Receber notificações por email
-- [ ] Fazer amizade
-- [ ] Desfazer amizade
-- [ ] Bloquear amigo
-- [ ] Desbloquear amigo
+- [x] Fazer amizade
+- [x] Desfazer amizade
+- [x] Bloquear amigo
+- [x] Desbloquear amigo
 - [x] Convidar amigos para evento
 - [ ] Desfazer convite para evento
-- [ ] Marcar comparecimento a evento
-- [ ] Desmarcar comparecimento a evento
+- [x] Marcar comparecimento a evento
+- [x] Desmarcar comparecimento a evento
 - [ ] Marcar item de lista de evento como comprado
 - [ ] Desmarcar item de lista de evento como comprado
 - [x] Registrar cliques em empresas
