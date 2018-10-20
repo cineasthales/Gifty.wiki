@@ -119,7 +119,7 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Recomendações         |           |           | X         | X         |           |           |
 | Login e Restrições    |           |           | X         | X         | X         |           |
 | Views Usuário         |           |           | X         | X         | X         |           |
-| Gráficos e Relatórios |           |           |           |           | X         | X         |
+| Gráficos e Relatórios |           |           |           |           |           | X         |
 | Aplicativo Móvel      |           |           |           |           |           | X         |
 | Revisão               |           |           |           |           |           | X         |
 
@@ -153,8 +153,8 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Desfazer convite para evento
 - [x] Marcar comparecimento a evento
 - [x] Desmarcar comparecimento a evento
-- [ ] Marcar item de lista de evento como comprado
-- [ ] Desmarcar item de lista de evento como comprado
+- [x] Marcar item de lista de evento como comprado
+- [x] Desmarcar item de lista de evento como comprado
 - [x] Registrar cliques em empresas
 - [x] Registrar cliques em anúncios
 - [x] Registrar _log_ de ações de usuários
