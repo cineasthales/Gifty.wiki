@@ -161,17 +161,11 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Registrar _log_ de ações em eventos
 - [x] Vincular interesses a usuários
 - [x] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
-- [ ] Organizar amigos por nome
-- [ ] Organizar amigos por data de início da amizade
-- [ ] Organizar eventos por data e hora
-- [ ] Organizar eventos por local
-- [ ] Organizar eventos por título
-- [ ] Organizar eventos por tipo de evento
+- [x] Organizar eventos por data e hora
 - [ ] Organizar eventos por data limite de confirmação
 - [ ] Organizar itens de lista por nome
-- [ ] Organizar itens de lista por categoria
 - [ ] Organizar itens de lista por preço
-- [ ] Organizar itens de lista por prioridade
+- [x] Organizar itens de lista por prioridade
 - [ ] Organizar itens de lista por data de adição na lista
 - [ ] Visualizar gráfico e/ou relatório de usuários por idade
 - [ ] Visualizar gráfico e/ou relatório de usuários por sexo
