@@ -99,7 +99,7 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [x] Criar e desenvolver as _controllers_ para intermediar _views_ e _models_ (Controllers);
 - [x] Criar e desenvolver as rotinas relacionadas às recomendações de itens para listas (Recomendações);
 - [x] Criar e desenvolver as _views_ de conteúdos secundários e principais das páginas de Usuário (Views Usuário);
-- [x] Criar e desenvolver as rotinas relacionadas ao _login_ e às restrições de acesso para usuários (Login e Restrições);
+- [ ] Criar e desenvolver as rotinas relacionadas ao _login_ e às restrições de acesso para usuários (Login e Restrições);
 - [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
 - [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
 - [ ] Revisar toda a implantação do projeto, realizando correções finais em _front-end_ e em _back-end_ (Revisão).
@@ -117,8 +117,8 @@ O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos 
 | Views Admin           |           | X         | X         |           |           |           |
 | Controllers           |           | X         | X         |           |           |           |
 | Recomendações         |           |           | X         | X         |           |           |
-| Login e Restrições    |           |           | X         | X         | X         |           |
 | Views Usuário         |           |           | X         | X         | X         |           |
+| Login e Restrições    |           |           | X         | X         | X         | X         |
 | Gráficos e Relatórios |           |           |           |           |           | X         |
 | Aplicativo Móvel      |           |           |           |           |           | X         |
 | Revisão               |           |           |           |           |           | X         |
