@@ -202,7 +202,6 @@ Os requisitos não funcionais abaixo descrevem as restrições deste sistema qua
 * Itens somente podem ser cadastrados via API de produtos;
 * Usuários podem ter no máximo dez eventos ativos;
 * A área interna só será acessível após o _login_ de um usuário previamente cadastrado e ativo;
-* Usuários que falharam no _login_ cinco vezes seguidas só poderão ter acesso liberado novamente após alteração de senha;
 * O sistema executará somente em navegadores _web_ e em sistemas operacionais Android.
 
 # Diagramas
