@@ -108,7 +108,7 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 
 O cronograma de desenvolvimento do projeto engloba em etapas todos os objetivos específicos acima descritos. Todos os prazos estão no ano de 2018 e são baseados nas datas de bancas e de entregas previamente estabelecidas.
 
-| Etapa                 | Até 01/04 | Até 19/05 | Até 25/06 | Até 21/09 | Até 26/10 | Até 09/12 |
+| Etapa                 | Até 01/04 | Até 19/05 | Até 25/06 | Até 21/09 | Até 26/10 | Até 28/11 |
 | --------------------- | --------- | --------- | --------- | --------- | --------- | --------- |
 | Proposta              | X         |           |           |           |           |           |
 | Banco de Dados        |           | X         |           |           |           |           |
