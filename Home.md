@@ -143,6 +143,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Cadastrar tipos de ações de usuários
 - [x] Cadastrar tipos de ações de eventos
 - [x] Adicionar itens à lista de presentes de evento
+- [ ] Retirar itens da lista de presentes de evento
 - [x] Alterar prioridade de itens na lista de evento
 - [x] Receber notificações por email
 - [x] Fazer amizade
@@ -161,19 +162,18 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Registrar _log_ de ações em eventos
 - [x] Vincular interesses a usuários
 - [x] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
-- [x] Organizar eventos por data e hora
-- [ ] Organizar eventos por data limite de confirmação
 - [ ] Organizar itens de lista por nome
 - [ ] Organizar itens de lista por preço
 - [x] Organizar itens de lista por prioridade
 - [ ] Organizar itens de lista por data de adição na lista
-- [ ] Visualizar gráfico
-- [ ] Visualizar gráfico 
-- [ ] Visualizar gráfico 
-- [ ] Visualizar gráfico 
-- [ ] Visualizar relatório
-- [ ] Visualizar relatório
-- [ ] Visualizar relatório
+- [x] Visualizar gráfico de usuários ativos por gênero
+- [x] Visualizar gráfico de cliques em anúncios ativos por empresa
+- [x] Visualizar gráfico de eventos ativos por estado
+- [x] Visualizar gráfico de eventos ativos por tipo
+- [x] Visualizar relatório de usuários ativos por região e por idade
+- [x] Visualizar relatório de eventos por local
+- [x] Visualizar relatório de categorias por itens e por interessados
+- [x] Visualizar relatório de cliques em anúncios por idade e por gênero
 
 ## Requisitos Não Funcionais
 
