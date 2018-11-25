@@ -99,10 +99,10 @@ Os objetivos específicos deste projeto detalham as diferentes metas para a conc
 - [x] Criar e desenvolver as _controllers_ para intermediar _views_ e _models_ (Controllers);
 - [x] Criar e desenvolver as rotinas relacionadas às recomendações de itens para listas (Recomendações);
 - [x] Criar e desenvolver as _views_ de conteúdos secundários e principais das páginas de Usuário (Views Usuário);
-- [ ] Criar e desenvolver as rotinas relacionadas ao _login_ e às restrições de acesso para usuários (Login e Restrições);
-- [ ] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
-- [ ] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
-- [ ] Revisar toda a implantação do projeto, realizando correções finais em _front-end_ e em _back-end_ (Revisão).
+- [x] Criar e desenvolver as rotinas relacionadas ao _login_ e às restrições de acesso para usuários (Login e Restrições);
+- [x] Possibilitar a geração de gráficos e de relatórios (Gráficos e Relatórios);
+- [x] Criar e desenvolver o aplicativo móvel do sistema (Aplicativo Móvel);
+- [x] Revisar toda a implantação do projeto, realizando correções finais em _front-end_ e em _back-end_ (Revisão).
 
 # Cronograma
 
@@ -144,7 +144,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Cadastrar tipos de ações de eventos
 - [x] Adicionar itens à lista de presentes de evento
 - [x] Alterar prioridade de itens na lista de evento
-- [ ] Receber notificações por email
+- [x] Receber notificações por email
 - [x] Fazer amizade
 - [x] Desfazer amizade
 - [x] Bloquear amigo
@@ -167,15 +167,13 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Organizar itens de lista por preço
 - [x] Organizar itens de lista por prioridade
 - [ ] Organizar itens de lista por data de adição na lista
-- [ ] Visualizar gráfico e/ou relatório de usuários por idade
-- [ ] Visualizar gráfico e/ou relatório de usuários por sexo
-- [ ] Visualizar gráfico e/ou relatório de usuários por localidade (cidade e UF)
-- [ ] Visualizar gráfico e/ou relatório de eventos por tipo
-- [ ] Visualizar gráfico e/ou relatório de eventos por época do ano
-- [ ] Visualizar gráfico e/ou relatório de listas por tipos de itens
-- [ ] Visualizar gráfico e/ou relatório de itens comprados por lista
-- [ ] Visualizar gráfico e/ou relatório de cliques em anúncios de empresas por época
-- [ ] Visualizar gráfico e/ou relatório de cliques em itens por empresas
+- [ ] Visualizar gráfico
+- [ ] Visualizar gráfico 
+- [ ] Visualizar gráfico 
+- [ ] Visualizar gráfico 
+- [ ] Visualizar relatório
+- [ ] Visualizar relatório
+- [ ] Visualizar relatório
 
 ## Requisitos Não Funcionais
 
