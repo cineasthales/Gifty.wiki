@@ -143,9 +143,9 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Cadastrar tipos de ações de usuários
 - [x] Cadastrar tipos de ações de eventos
 - [x] Adicionar itens à lista de presentes de evento
-- [ ] Retirar itens da lista de presentes de evento
+- [x] Retirar itens da lista de presentes de evento
 - [x] Alterar prioridade de itens na lista de evento
-- [x] Receber notificações por email
+- [x] Receber notificações por e-mail
 - [x] Fazer amizade
 - [x] Desfazer amizade
 - [x] Bloquear amigo
