@@ -165,7 +165,6 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [ ] Organizar itens de lista por nome
 - [ ] Organizar itens de lista por preço
 - [x] Organizar itens de lista por prioridade
-- [ ] Organizar itens de lista por data de adição na lista
 - [x] Visualizar gráfico de usuários ativos por gênero
 - [x] Visualizar gráfico de cliques em anúncios ativos por empresa
 - [x] Visualizar gráfico de eventos ativos por estado
