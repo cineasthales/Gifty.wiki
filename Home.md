@@ -161,7 +161,7 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Registrar _log_ de ações de usuários
 - [x] Registrar _log_ de ações em eventos
 - [x] Vincular interesses a usuários
-- [x] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses do usuário
+- [x] Receber recomendações de itens baseadas em histórico de listas, em cliques e em interesses
 - [x] Visualizar gráfico de usuários ativos por gênero
 - [x] Visualizar gráfico de cliques em anúncios ativos por empresa
 - [x] Visualizar gráfico de eventos ativos por estado
