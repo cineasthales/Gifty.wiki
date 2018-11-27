@@ -156,7 +156,6 @@ Os requisitos funcionais abaixo enumeram as funcionalidades deste sistema.
 - [x] Desmarcar comparecimento a evento
 - [x] Marcar item de lista de evento como comprado
 - [x] Desmarcar item de lista de evento como comprado
-- [x] Registrar cliques em empresas
 - [x] Registrar cliques em anúncios
 - [x] Registrar _log_ de ações de usuários
 - [x] Registrar _log_ de ações em eventos
@@ -206,7 +205,7 @@ Os diagramas permitem uma visualização detalhada de alguns aspectos deste proj
 
 ## Diagrama Entidade-Relacionamento
 
-O diagrama entidade-relacionamento (Figura 6) projeta o banco de dados de acordo com as necessidades deste sistema. Serão implementadas tabelas para usuários, endereços, telefones, categorias, empresas, anúncios, eventos, tipos de eventos, itens, cliques em anúncios e cliques em empresas. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos são gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
+O diagrama entidade-relacionamento (Figura 6) projeta o banco de dados de acordo com as necessidades deste sistema. Serão implementadas tabelas para usuários, endereços, telefones, categorias, empresas, anúncios, eventos, tipos de eventos, itens e cliques em anúncios. Além disso, os relacionamentos N:M originam as tabelas para interesses, amizades, convidados e listas. Por fim, históricos são gerados em log de usuários (associado a ações de usuários) e log de eventos (ligado a ações de eventos).
 
 ![ER Gifty](http://thalescastro.16mb.com/er8.png)
 _Figura 6 - diagrama entidade-relacionamento do Gifty_
